@@ -10,7 +10,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Aella Nguyen">
 <meta property="og:title" content="Aella Nguyen | Corporate Finance, FP&amp;A and Data Analytics">
-<meta property="og:description" content="Microsoft Finance Analyst Intern. CFA Research Challenge team lead. Ten projects, each with the evidence attached.">
+<meta property="og:description" content="Microsoft Finance Analyst Intern. CFA Research Challenge team lead. Eleven projects, each with the evidence attached.">
 <meta property="og:url" content="https://nguynh02.github.io/Aella_Portfolio/">
 <meta property="og:image" content="https://nguynh02.github.io/Aella_Portfolio/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -849,7 +849,7 @@ body::before{background:#002941}
 .p-body code{font-family:var(--f-mono);font-size:.86em;padding:1px 6px;border-radius:6px;background:var(--code-bg)}
 .viz .slive{fill:var(--warm-wash);stroke:var(--warm);stroke-width:1.5;stroke-dasharray:4 3}
 .legend i.llive{background:var(--warm-wash);outline:1.5px dashed var(--warm);outline-offset:-1.5px}
-.viz .s5{fill:var(--s5)}.viz .s6{fill:var(--s6)}.viz .ln5{stroke:var(--s5)}.viz .ln6{stroke:var(--s6)}.viz .lnb{stroke-width:3.5}
+.viz .s5{fill:var(--s5)}.viz .s6{fill:var(--s6)}.viz .ln5{stroke:var(--s5)}.viz .ln6{stroke:var(--s6)}.viz .lnb{stroke-width:3.5}.viz .shade{fill:var(--line)}.viz .gdot{opacity:0!important}.viz .gdot.on{opacity:1!important}.viz .whisker.wsig{stroke:var(--s2);opacity:.8}
 .hero-copy>*,.portrait{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
 .hero-copy>:nth-child(2){animation-delay:.06s}.hero-copy>:nth-child(3){animation-delay:.14s}.hero-copy>:nth-child(4){animation-delay:.2s}.hero-copy>:nth-child(5){animation-delay:.26s}.hero-copy>:nth-child(6){animation-delay:.32s}.portrait{animation-delay:.12s}
 @keyframes rise{from{opacity:0;transform:translateY(22px)}}
@@ -973,7 +973,7 @@ body::before{background:#002941}
       <div class="section-head" data-rv>
         <div>
           <p class="eyebrow"><span class="idx">02</span>Selected work</p>
-          <h2 class="h2">Ten projects, <em>evidence attached</em></h2>
+          <h2 class="h2">Eleven projects, <em>evidence attached</em></h2>
           <p class="section-sub">Pick a role to see the most relevant work first.</p>
         </div>
         <div class="filters" role="group" aria-label="Filter projects by role">
@@ -981,7 +981,7 @@ body::before{background:#002941}
           <button class="chip" type="button" data-filter="fpa" aria-pressed="false"><i aria-hidden="true"></i>FP&amp;A &amp; Corporate Finance</button>
           <button class="chip" type="button" data-filter="ana" aria-pressed="false"><i class="ana" aria-hidden="true"></i>Data &amp; Analytics</button>
           <button class="chip" type="button" data-filter="inv" aria-pressed="false"><i class="inv" aria-hidden="true"></i>Investments &amp; Risk</button>
-          <span class="filter-count" id="filter-count" aria-live="polite">10 projects</span>
+          <span class="filter-count" id="filter-count" aria-live="polite">11 projects</span>
         </div>
       </div>
 
@@ -1100,7 +1100,7 @@ body::before{background:#002941}
         </a>
       </div>
 
-      <div class="grid-3">
+      <div class="grid-2">
         <a class="card" href="#citi" data-tags="fpa inv">
           <span class="cat">Job simulation · Citi</span>
           <h3>A bank P&amp;L under rising credit costs</h3>
@@ -1116,9 +1116,19 @@ body::before{background:#002941}
           <h3>Do minimum wage hikes cost teen jobs?</h3>
           <ul class="pts">
             <li>Stacked DiD across <b>33</b> state increases of $0.25+.</li>
-            <li>No detectable job loss in year one: <b class="nw">+0.11 pp</b>, <span class="nw">p = 0.83</span>.</li>
+            <li>No clear job loss in year one: <b class="nw">+0.81 pp</b>, <span class="nw">p = 0.095</span>.</li>
           </ul>
           <ul class="tags"><li class="tag">Causal inference</li><li class="tag">Event study</li><li class="tag">Stata</li></ul>
+          <div class="card-foot"><span class="role">Solo project</span><span class="cta">Read <span class="arr">→</span></span></div>
+        </a>
+        <a class="card" href="#gold" data-tags="inv ana">
+          <span class="cat cat-inv">Financial econometrics · ECON 340B</span>
+          <h3>Does gold protect stocks on the worst days?</h3>
+          <ul class="pts">
+            <li>Tested <b>5,283</b> trading days of gold (GLD) against stocks (SPY), 2005-2025.</li>
+            <li>On crash days gold held steady but did not rise: slope <b class="nw">−0.03</b>, <span class="nw">p = 0.82</span>.</li>
+          </ul>
+          <ul class="tags"><li class="tag">Time series</li><li class="tag">HAC regression</li><li class="tag">Python</li></ul>
           <div class="card-foot"><span class="role">Solo project</span><span class="cta">Read <span class="arr">→</span></span></div>
         </a>
         <a class="card" href="#factor" data-tags="inv ana">
@@ -1177,7 +1187,7 @@ body::before{background:#002941}
             <li><span>Power BI and DAX (40+ measures)</span><span class="ev"><a href="#microsoft">Microsoft</a></span></li>
             <li><span>SQL pipeline from SEC filings to model inputs</span><span class="ev"><a href="#alphabet">Alphabet</a></span></li>
             <li><span>Python pipelines on 2.26M rows</span><span class="ev"><a href="#indego">Indego</a></span></li>
-            <li><span>Econometrics: stacked DiD, event study</span><span class="ev"><a href="#minwage">Min wage</a></span></li>
+            <li><span>Econometrics: stacked DiD, event study, HAC regression</span><span class="ev"><a href="#minwage">Min wage</a><a href="#gold">Gold</a></span></li>
             <li><span>Backtesting and factor research</span><span class="ev"><a href="#factor">Factor</a><a href="#tsla">TSLA</a></span></li>
             <li><span>Data validation before it ships</span><span class="ev"><a href="#microsoft">Microsoft</a><a href="#indego">Indego</a></span></li>
             <li><span>SQL and data analytics, certified</span><span class="ev"><a href="#credentials">Google</a></span></li>
@@ -1403,7 +1413,7 @@ body::before{background:#002941}
 <!-- ============ MICROSOFT ============ -->
 <article id="view-microsoft" class="view project" hidden>
   <div class="wrap">
-    <div class="crumbs"><a class="back" href="#work">← All projects</a><span class="crumb-pos">1 of 10</span></div>
+    <div class="crumbs"><a class="back" href="#work">← All projects</a><span class="crumb-pos">1 of 11</span></div>
     <header class="p-head">
       <div>
         <span class="cat">Experience case study · Microsoft · May&nbsp;2026&nbsp;-&nbsp;Aug.&nbsp;2026</span>
@@ -1494,7 +1504,7 @@ body::before{background:#002941}
 <!-- ============ ALPHABET ============ -->
 <article id="view-alphabet" class="view project" hidden>
   <div class="wrap">
-    <div class="crumbs"><a class="back" href="#work">← All projects</a><span class="crumb-pos">2 of 10</span></div>
+    <div class="crumbs"><a class="back" href="#work">← All projects</a><span class="crumb-pos">2 of 11</span></div>
     <header class="p-head">
       <div>
         <span class="cat">FP&amp;A case study · SEC data, SQL, Python, Excel · Nov.&nbsp;2026</span>
@@ -1660,7 +1670,7 @@ body::before{background:#002941}
 <!-- ============ AI CAPEX WATCH ============ -->
 <article id="view-capex-watch" class="view project" hidden>
   <div class="wrap">
-    <div class="crumbs"><a class="back" href="#alphabet">← Alphabet case study</a><span class="crumb-pos">Tracker built on project 2 of 10</span></div>
+    <div class="crumbs"><a class="back" href="#alphabet">← Alphabet case study</a><span class="crumb-pos">Tracker built on project 2 of 11</span></div>
     <header class="p-head">
       <div>
         <span class="cat">Forecast tracker · SEC data, SQL, Python · Data through Q3&nbsp;2026</span>
@@ -1789,7 +1799,7 @@ body::before{background:#002941}
 <!-- ============ TESLA ENERGY ============ -->
 <article id="view-tesla-energy" class="view project" hidden>
   <div class="wrap">
-    <div class="crumbs"><a class="back" href="#work">← All projects</a><span class="crumb-pos">3 of 10</span></div>
+    <div class="crumbs"><a class="back" href="#work">← All projects</a><span class="crumb-pos">3 of 11</span></div>
     <header class="p-head">
       <div>
         <span class="cat">FP&amp;A case study · Public filings · Nov.&nbsp;2026</span>
@@ -1925,7 +1935,7 @@ body::before{background:#002941}
 <!-- ============ INDEGO ============ -->
 <article id="view-indego" class="view project" hidden>
   <div class="wrap">
-    <div class="crumbs"><a class="back" href="#work">← All projects</a><span class="crumb-pos">4 of 10</span></div>
+    <div class="crumbs"><a class="back" href="#work">← All projects</a><span class="crumb-pos">4 of 11</span></div>
     <header class="p-head">
       <div>
         <span class="cat cat-ana">Independent analysis · Public data · Oct.&nbsp;2026</span>
@@ -2039,7 +2049,7 @@ body::before{background:#002941}
 <!-- ============ CFA ============ -->
 <article id="view-cfa" class="view project" hidden>
   <div class="wrap">
-    <div class="crumbs"><a class="back" href="#work">← All projects</a><span class="crumb-pos">5 of 10</span></div>
+    <div class="crumbs"><a class="back" href="#work">← All projects</a><span class="crumb-pos">5 of 11</span></div>
     <header class="p-head">
       <div>
         <span class="cat cat-inv">Equity research · CFA Institute Research Challenge · Sep.&nbsp;2025&nbsp;-&nbsp;Feb.&nbsp;2026</span>
@@ -2176,7 +2186,7 @@ body::before{background:#002941}
 <!-- ============ CITI ============ -->
 <article id="view-citi" class="view project" hidden>
   <div class="wrap">
-    <div class="crumbs"><a class="back" href="#work">← All projects</a><span class="crumb-pos">6 of 10</span></div>
+    <div class="crumbs"><a class="back" href="#work">← All projects</a><span class="crumb-pos">6 of 11</span></div>
     <header class="p-head">
       <div>
         <span class="cat">Job simulation · Citi Finance virtual program</span>
@@ -2245,12 +2255,12 @@ body::before{background:#002941}
 <!-- ============ MIN WAGE ============ -->
 <article id="view-minwage" class="view project" hidden>
   <div class="wrap">
-    <div class="crumbs"><a class="back" href="#work">← All projects</a><span class="crumb-pos">7 of 10</span></div>
+    <div class="crumbs"><a class="back" href="#work">← All projects</a><span class="crumb-pos">7 of 11</span></div>
     <header class="p-head">
       <div>
         <span class="cat cat-ana">Econometrics research · ECON 352 · Fall 2026</span>
         <h1 class="p-title" tabindex="-1">Do minimum wage hikes cost teen jobs?</h1>
-        <p class="p-dek">No detectable job loss in the first year. Across 33 state increases of $0.25 or more, the estimated effect on teen employment is +0.11 percentage points, statistically indistinguishable from zero.</p>
+        <p class="p-dek">No clear evidence of job losses in the first year. Across 33 state increases of $0.25 or more, my preferred estimate is +0.81 percentage points (95% CI −0.15 to +1.77), significant at 10% but not 5%. Teen employment in treated states was already catching up before the increases, so I read this as no evidence of job loss, not proof of a gain.</p>
       </div>
       <aside class="keydata" aria-label="Key data">
         <h2 class="kd-title">Key data</h2>
@@ -2258,63 +2268,80 @@ body::before{background:#002941}
           <div><dt>Role</dt><dd>Solo, end to end</dd></div>
           <div><dt>Status</dt><dd>Final paper</dd></div>
           <div><dt>Data</dt><dd>IPUMS CPS Basic Monthly, 2010-2019; Vaghul and Zipperer minimum wages</dd></div>
-          <div><dt>Method</dt><dd>Stacked DiD, event study, wild cluster bootstrap</dd></div>
+          <div><dt>Method</dt><dd>Stacked DiD with corrective weights, event study, leave-one-out checks</dd></div>
           <div><dt>Tools</dt><dd>Stata</dd></div>
           <div><dt>Best fit</dt><dd class="fit">Data analyst, economic research, risk analytics</dd></div>
         </dl>
       </aside>
     </header>
     <div class="stats">
-      <div class="stat"><b>+0.11 pp</b><span>Effect on teen employment</span><small>Wild bootstrap p = 0.83, not significant</small></div>
-      <div class="stat"><b>33</b><span>Treated state-events</span><small>Increases of $0.25+, in 11 cohorts</small></div>
-      <div class="stat"><b>10,008</b><span>State-month observations</span><small>Stacked; all 50 states and DC</small></div>
-      <div class="stat"><b>p = 0.41</b><span>Pre-trend test</span><small>Wild bootstrap; no sign of diverging trends</small></div>
+      <div class="stat"><b>+0.81 pp</b><span>Preferred effect on teen employment</span><small>Population-weighted; p = 0.095</small></div>
+      <div class="stat"><b>33</b><span>Qualifying increases</span><small>$0.25+, in 26 jurisdictions and 11 cohorts</small></div>
+      <div class="stat"><b>10,008</b><span>Stacked state-month rows</span><small>All 50 states and DC</small></div>
+      <div class="stat"><b>p = 0.068</b><span>Joint pre-trend test</span><small>Months −12 to −2; flagged, not hidden</small></div>
     </div>
     <section class="p-sec">
       <h2>The ask</h2>
-      <div class="p-body"><p class="ask">What is the causal effect of state minimum-wage increases of at least $0.25 on employment among teens ages 16 to 19?</p></div>
+      <div class="p-body"><p class="ask">Does an increase of at least $0.25 in a state's minimum wage change the employment rate of teens ages 16 to 19 over the next twelve months?</p></div>
     </section>
     <section class="p-sec">
       <h2>What I did</h2>
       <div class="p-body"><ul class="ticks">
         <li>Built a <b>survey-weighted state-month panel</b> of teen employment from IPUMS CPS, merged with monthly state minimum wages.</li>
-        <li>Defined <b>substantial events</b>: increases of $0.25 or more, with no other such increase 24 months before or 11 months after.</li>
-        <li>Ran a <b>stacked difference-in-differences</b>: one sub-experiment per cohort, clean controls and corrective weights.</li>
+        <li>Defined <b>qualifying increases</b>: $0.25 or more, with no other such increase 24 months before or 11 months after.</li>
+        <li>Ran a <b>stacked difference-in-differences</b>: one sub-experiment per cohort, clean controls and corrective weights, with and without <b>teen population weights</b>.</li>
         <li>Tested <b>parallel trends</b> with a monthly event study, from 12 months before to 11 months after.</li>
-        <li>Used a <b>wild cluster bootstrap</b> (9,999 draws), since there are only 51 state clusters.</li>
+        <li>Stress-tested the result: a formal test of the gap between the two weightings, <b>62 leave-one-out runs</b> and controls matched on early trends.</li>
       </ul></div>
     </section>
     <section class="p-sec">
       <h2>What I found</h2>
       <div class="p-body">
         <figure class="exhibit" data-ex="mw-es">
-          <figcaption class="ex-head"><span class="ex-num">Exhibit 1</span><span class="ex-title">Event study: effect on teen employment, percentage points</span></figcaption>
+          <figcaption class="ex-head"><span class="ex-num">Exhibit 1</span><span class="ex-title">Population-weighted event study: effect on teen employment, percentage points</span></figcaption>
           <div class="legend"><span><i class="l1" style="border-radius:50%"></i>Estimate</span><span><i class="ln" style="background:var(--s1);opacity:.55"></i>95% confidence interval</span></div>
-          <div class="chart" data-chart="mw-es" role="img" aria-label="Monthly event-study estimates from 12 months before to 11 months after an increase. Estimates move around zero and every 95 percent confidence interval includes zero."></div>
-          <div class="ex-foot"><span>Month −1 is the reference. 95% intervals use state-clustered SEs. Source: IPUMS CPS, my estimates.</span><button class="link-btn" type="button" data-toggle-table>Show data</button></div>
+          <div class="chart" data-chart="mw-es" role="img" aria-label="Monthly event-study estimates from 12 months before to 11 months after an increase. Estimates start near minus 1.9 at month minus 12 and move toward zero before the increase. Every 95 percent confidence interval includes zero."></div>
+          <div class="ex-foot"><span>Month −1 is the reference. 95% intervals use state-clustered SEs (51 clusters). Joint pre-test p = 0.068 for months −12 to −2, p = 0.51 for months −6 to −2. Source: IPUMS CPS, my estimates.</span><button class="link-btn" type="button" data-toggle-table>Show data</button></div>
           <div class="ex-table" hidden></div>
         </figure>
         <figure class="exhibit">
           <figcaption class="ex-head"><span class="ex-num">Exhibit 2</span><span class="ex-title">Stacked difference-in-differences estimates</span></figcaption>
           <div class="ex-table" style="margin-top:0">
             <table class="data">
-              <thead><tr><th></th><th class="num">Model 1: main</th><th class="num">Model 2: + controls</th></tr></thead>
+              <thead><tr><th></th><th class="num">Model 1</th><th class="num">Model 2</th><th class="num">Model 3: preferred</th><th class="num">Model 4</th></tr></thead>
               <tbody>
-                <tr><td>Treated × Post (pp)</td><td class="num">0.109</td><td class="num">0.106</td></tr>
-                <tr><td>State-clustered SE (pp)</td><td class="num">0.499</td><td class="num">0.507</td></tr>
-                <tr><td>Clustered p-value</td><td class="num">0.829</td><td class="num">0.835</td></tr>
-                <tr><td>Wild bootstrap p-value</td><td class="num">0.830</td><td class="num">0.836</td></tr>
-                <tr><td>Demographic controls</td><td class="num">No</td><td class="num">Yes</td></tr>
-                <tr class="total"><td>Observations</td><td class="num">10,008</td><td class="num">10,008</td></tr>
+                <tr><td style="white-space:nowrap">Treated × Post (pp)</td><td class="num">0.109</td><td class="num">0.106</td><td class="num"><b>0.812</b></td><td class="num">0.862</td></tr>
+                <tr><td style="white-space:nowrap">State-clustered SE (pp)</td><td class="num">0.499</td><td class="num">0.507</td><td class="num">0.478</td><td class="num">0.566</td></tr>
+                <tr><td style="white-space:nowrap">p-value</td><td class="num">0.829</td><td class="num">0.835</td><td class="num">0.095</td><td class="num">0.134</td></tr>
+                <tr><td style="white-space:nowrap">95% CI (pp)</td><td class="num">−0.89 to 1.11</td><td class="num">−0.91 to 1.13</td><td class="num">−0.15 to 1.77</td><td class="num">−0.28 to 2.00</td></tr>
+                <tr><td style="white-space:nowrap">Population weights</td><td class="num">No</td><td class="num">No</td><td class="num">Yes</td><td class="num">Yes</td></tr>
+                <tr><td style="white-space:nowrap">Demographic controls</td><td class="num">No</td><td class="num">Yes</td><td class="num">No</td><td class="num">Yes</td></tr>
+                <tr class="total"><td style="white-space:nowrap">Observations</td><td class="num">10,008</td><td class="num">10,008</td><td class="num">10,008</td><td class="num">10,008</td></tr>
               </tbody>
             </table>
           </div>
-          <div class="ex-foot"><span>Both models: state × cohort and calendar month × cohort fixed effects, corrective stacked-DiD weights, 51 state clusters.</span></div>
+          <div class="ex-foot"><span>All models: state × cohort and calendar month × cohort fixed effects, corrective stacked-DiD weights, SEs clustered by state (51 clusters). Models 3 and 4 also weight each state-month by its teen population.</span></div>
+        </figure>
+        <figure class="exhibit">
+          <figcaption class="ex-head"><span class="ex-num">Exhibit 3</span><span class="ex-title">Checks on the preferred estimate</span></figcaption>
+          <div class="ex-table" style="margin-top:0">
+            <table class="data">
+              <thead><tr><th>Check</th><th class="num">Result</th></tr></thead>
+              <tbody>
+                <tr><td>Controls matched on early employment trends<small>Half of the eligible controls, closest to the treated slope in months −12 to −7</small></td><td class="num">+0.74 pp, p = 0.134</td></tr>
+                <tr><td>Population minus equal-state estimate<small>Formal test with the joint state-clustered covariance</small></td><td class="num">+0.70 pp, p = 0.074</td></tr>
+                <tr><td>Drop one state at a time<small>51 runs, weights recalculated each time</small></td><td class="num">+0.58 to +1.02 pp</td></tr>
+                <tr><td>Drop one cohort at a time<small>11 runs, weights recalculated each time</small></td><td class="num">+0.58 to +1.15 pp</td></tr>
+                <tr><td>Small (under 10%) vs large (10%+) increases<small>18 and 15 events, population weights</small></td><td class="num">+1.11 vs +0.58 pp, difference p = 0.634</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="ex-foot"><span>Leave-one-out rows are ranges of point estimates from different samples, not confidence intervals.</span></div>
         </figure>
         <div class="callout">
           <h3>Takeaway</h3>
-          <p>No evidence that increases of $0.25 or more cut teen jobs within a year. The estimate is small and not significant, and the event study shows no downward drift after increases.</p>
-          <p>A null result is not proof of zero. Limits: short-run effects only, noisy CPS samples in small states, and parallel trends can't be observed directly.</p>
+          <p>No clear evidence that increases of $0.25 or more cut teen jobs in the first year. The preferred estimate is positive but significant only at 10%, and the equal-state estimate is close to zero (+0.11 pp).</p>
+          <p>The catch: teen employment in treated states was already improving before the increases, so the estimate could be too high. Controls matched on early trends give +0.74 pp (p = 0.134) and do not remove the problem. Small CPS samples in some states add noise, and the results cover only the first twelve months.</p>
         </div>
       </div>
     </section>
@@ -2322,34 +2349,34 @@ body::before{background:#002941}
       <h2>Design</h2>
       <div class="p-body">
         <figure class="exhibit">
-          <figcaption class="ex-head"><span class="ex-num">Exhibit 3</span><span class="ex-title">Descriptive statistics, stacked sample</span></figcaption>
+          <figcaption class="ex-head"><span class="ex-num">Exhibit 4</span><span class="ex-title">Descriptive statistics, stacked sample</span></figcaption>
           <div class="ex-table" style="margin-top:0">
             <table class="data">
               <thead><tr><th>Variable</th><th class="num">All</th><th class="num">Treated</th><th class="num">Controls</th></tr></thead>
               <tbody>
                 <tr><td>Teen employment rate (%)</td><td class="num">32.16</td><td class="num">31.66</td><td class="num">32.20</td></tr>
                 <tr><td>Female share (%)</td><td class="num">49.24</td><td class="num">48.85</td><td class="num">49.27</td></tr>
-                <tr><td>Average age (years)</td><td class="num">17.42</td><td class="num">17.45</td><td class="num">17.42</td></tr>
                 <tr><td>Effective minimum wage ($)</td><td class="num">7.58</td><td class="num">8.19</td><td class="num">7.53</td></tr>
-                <tr><td>State-month observations</td><td class="num">10,008</td><td class="num">792</td><td class="num">9,216</td></tr>
+                <tr><td>Teen population, per state-month</td><td class="num">322,054</td><td class="num">321,134</td><td class="num">322,133</td></tr>
+                <tr><td>Stacked rows</td><td class="num">10,008</td><td class="num">792</td><td class="num">9,216</td></tr>
                 <tr class="total"><td>State × cohort units</td><td class="num">417</td><td class="num">33</td><td class="num">384</td></tr>
               </tbody>
             </table>
           </div>
-          <div class="ex-foot"><span>Means use the corrective stacked-DiD weights; counts are unweighted. Event months −12 to +11.</span></div>
+          <div class="ex-foot"><span>Means use the corrective stacked-DiD weights, without population weights; counts are unweighted. Event months −12 to +11.</span></div>
         </figure>
         <div class="eq" role="math" aria-label="Employment for state s in cohort c and month t equals alpha s c plus lambda c t plus beta times Treated times Post plus X prime gamma plus error.">Employment<sub>sct</sub> = α<sub>sc</sub> + λ<sub>ct</sub> + β(Treated<sub>sc</sub> × Post<sub>ct</sub>) + X′<sub>sct</sub>γ + ε<sub>sct</sub></div>
-        <p class="note">β is the effect. Fixed effects absorb state-by-cohort levels and cohort-specific monthly shocks.</p>
+        <p class="note">β is the effect. Fixed effects absorb state-by-cohort levels and cohort-specific monthly shocks. Corrective weights balance cohorts with different numbers of treated and control states.</p>
       </div>
     </section>
     <section class="p-sec">
       <h2>Skills</h2>
       <div class="p-body skills-two">
-        <div><h3>Technical</h3><ul class="tags"><li class="tag">Stata</li><li class="tag">Stacked difference-in-differences</li><li class="tag">Event study</li><li class="tag">Wild cluster bootstrap</li><li class="tag">Panel data</li><li class="tag">Survey weights</li></ul></div>
+        <div><h3>Technical</h3><ul class="tags"><li class="tag">Stata</li><li class="tag">Stacked difference-in-differences</li><li class="tag">Event study</li><li class="tag">Corrective stack weights</li><li class="tag">Leave-one-out checks</li><li class="tag">Panel data</li><li class="tag">Survey weights</li></ul></div>
         <div><h3>Soft skills</h3><ul class="soft">
           <li><b>Independence.</b> Scoped, built and wrote it alone.</li>
           <li><b>Coachability.</b> Rebuilt the design after feedback, from a simple treated-versus-untreated split to $0.25+ events with clean controls.</li>
-          <li><b>Honest reporting.</b> Reported a null result without overclaiming.</li>
+          <li><b>Honest reporting.</b> Put the pre-trend problem in the main results, not a footnote.</li>
         </ul></div>
       </div>
     </section>
@@ -2358,31 +2385,166 @@ body::before{background:#002941}
       <div class="p-body">
         <div class="files">
           <div class="file"><span class="file-ic">PDF</span><div>
-            <h3>Final paper</h3><p>9 pages: methods, results, references</p>
+            <h3>Final paper</h3><p>24 pages: methods, results, appendix tables and figures</p>
             <div class="file-actions">
               <a class="btn btn-small" href="doc-minimum-wage-paper.pdf" target="_blank" rel="noopener" data-view="minwage">View paper</a>
               <a class="btn btn-small btn-ghost" href="doc-minimum-wage-paper.pdf" download="Aella_Nguyen_Minimum_Wage_Teen_Employment.pdf" data-dl>Download PDF</a>
               <span class="dl-status" aria-live="polite"></span>
             </div></div></div>
           <div class="file"><span class="file-ic">ZIP</span><div>
-            <h3>Stata code and results</h3><p>5 do-files, 4 result tables, README</p>
+            <h3>Stata code</h3><p>2 do-files (build and run) and a README</p>
             <div class="file-actions">
               <button class="btn btn-small" type="button" data-open-code="codebox-minwage">View code</button>
               <a class="btn btn-small btn-ghost" href="code-minimum-wage-stata.zip" download="Aella_Nguyen_Minimum_Wage_Stata_Code.zip" data-dl data-embedded="zip-minwage">Download ZIP</a>
               <span class="dl-status" aria-live="polite"></span>
             </div></div></div>
         </div>
-        <details class="codebox" id="codebox-minwage" data-src="src-minwage"><summary>05_stacked_did_event_study.do</summary><pre><code class="language-plaintext" id="code-minwage"></code></pre></details>
+        <details class="codebox" id="codebox-minwage" data-src="src-minwage"><summary>FINAL_01_RUN.do</summary><pre><code class="language-plaintext" id="code-minwage"></code></pre></details>
       </div>
     </section>
-    <nav class="p-next" aria-label="More projects"><a href="#citi"><small>← Previous</small><b>A bank P&amp;L under rising credit costs</b></a><a class="nx" href="#factor"><small>Next →</small><b>Sales growth factor study</b></a></nav>
+    <nav class="p-next" aria-label="More projects"><a href="#citi"><small>← Previous</small><b>A bank P&amp;L under rising credit costs</b></a><a class="nx" href="#gold"><small>Next →</small><b>Gold as a safe haven for stocks</b></a></nav>
+  </div>
+</article>
+
+<!-- ============ GOLD ============ -->
+<article id="view-gold" class="view project" hidden>
+  <div class="wrap">
+    <div class="crumbs"><a class="back" href="#work">← All projects</a><span class="crumb-pos">8 of 11</span></div>
+    <header class="p-head">
+      <div>
+        <span class="cat cat-inv">Financial econometrics · ECON 340B · December 2026</span>
+        <h1 class="p-title" tabindex="-1">Does gold protect stocks on the worst days?</h1>
+        <p class="p-dek">Not reliably. On the worst 5% of days for US stocks, gold barely moved with them: a slope of −0.03 (p = 0.82). It held its value instead of falling, but it did not rise to offset losses, and from 2020 to 2025 it tended to fall with stocks.</p>
+      </div>
+      <aside class="keydata" aria-label="Key data">
+        <h2 class="kd-title">Key data</h2>
+        <dl>
+          <div><dt>Role</dt><dd>Solo, end to end</dd></div>
+          <div><dt>Status</dt><dd>Final paper</dd></div>
+          <div><dt>Data</dt><dd>GLD and SPY daily adjusted prices, 2005-2025 (Yahoo Finance, course file)</dd></div>
+          <div><dt>Method</dt><dd>OLS with a downturn interaction, Newey-West HAC errors, subperiod checks</dd></div>
+          <div><dt>Tools</dt><dd>Python: pandas, statsmodels, matplotlib</dd></div>
+          <div><dt>Best fit</dt><dd class="fit">Investment research, risk analytics, asset allocation</dd></div>
+        </dl>
+      </aside>
+    </header>
+    <div class="stats">
+      <div class="stat"><b>−0.03</b><span>Gold's slope on crash days</span><small>p = 0.82; 95% CI −0.27 to +0.22</small></div>
+      <div class="stat"><b>−0.08%</b><span>Gold's average crash-day return</span><small>vs −2.92% for SPY; up on 44% of those days</small></div>
+      <div class="stat"><b>5,283</b><span>Matched trading days</span><small>265 are the worst 5% of SPY days</small></div>
+      <div class="stat"><b>+0.21</b><span>Crash-day slope, 2020-2025</span><small>p = 0.002: gold fell with stocks</small></div>
+    </div>
+    <section class="p-sec">
+      <h2>The ask</h2>
+      <div class="p-body"><p class="ask">Does gold protect US stock investors on the days stocks fall hardest, or does it fall with them?</p></div>
+    </section>
+    <section class="p-sec">
+      <h2>What I did</h2>
+      <div class="p-body"><ul class="ticks">
+        <li>Matched <b>5,283 daily returns</b> on GLD and SPY from 2005 to 2025, computing returns on each fund's own calendar first so no day is lost.</li>
+        <li>Marked the <b>worst 5% of SPY days</b> (a loss of 1.77% or more) as downturn days: 265 of them.</li>
+        <li>Tested the <b>hedge and safe-haven definitions</b> of Baur and Lucey (2010) with a regression that lets gold's slope on stocks change on downturn days.</li>
+        <li>Used <b>Newey-West HAC standard errors</b>, because daily returns have fat tails and volatility that clusters.</li>
+        <li>Stress-tested it <b>six ways</b> (a 1% cutoff, no 2020, 10 lags, three subperiods), then checked for a delayed gain up to 21 trading days later.</li>
+      </ul></div>
+    </section>
+    <section class="p-sec">
+      <h2>What I found</h2>
+      <div class="p-body">
+        <figure class="exhibit" data-ex="gold-growth">
+          <figcaption class="ex-head"><span class="ex-num">Exhibit 1</span><span class="ex-title">Growth of $1 in gold and stocks, 2005-2025</span></figcaption>
+          <div class="legend"><span><i class="ln" style="background:var(--s2)"></i>Gold (GLD)</span><span><i class="ln" style="background:var(--s1)"></i>Stocks (SPY)</span><span><i style="background:var(--line)"></i>Crash windows</span></div>
+          <div class="chart" data-chart="gold-growth" role="img" aria-label="Growth of one dollar from 2005 to 2025, month-end values. Gold ends at 9.05 dollars and stocks at 8.32 dollars. In the 2007 to 2009 crisis, stocks fell 55 percent while gold rose 24 percent. In the 2020 COVID crash, stocks fell 34 percent and gold fell 4 percent."></div>
+          <div class="ex-foot"><span>Month-end values. Shaded: the 2007-09 crisis (Oct. 9, 2007 to Mar. 9, 2009), when SPY fell 55% and GLD rose 24%, and the COVID crash (Feb. 19 to Mar. 23, 2020), when SPY fell 34% and GLD fell 4%. Source: Yahoo Finance adjusted prices, my calculations.</span><button class="link-btn" type="button" data-toggle-table>Show data</button></div>
+          <div class="ex-table" hidden></div>
+        </figure>
+        <p class="note">Over weeks and months, gold held up well. The question is whether that holds day by day, on the days a stock investor most needs it.</p>
+        <figure class="exhibit" data-ex="gold-days">
+          <figcaption class="ex-head"><span class="ex-num">Exhibit 2</span><span class="ex-title">Average daily return on the worst 5% of SPY days vs all other days</span></figcaption>
+          <div class="legend"><span><i class="l1"></i>Stocks (SPY)</span><span><i class="l2"></i>Gold (GLD)</span></div>
+          <div class="chart" data-chart="gold-days" role="img" aria-label="On the 5,018 other days, SPY averaged plus 0.20 percent and GLD plus 0.05 percent. On the 265 worst SPY days, SPY averaged minus 2.92 percent and GLD minus 0.08 percent."></div>
+          <div class="ex-foot"><span>Downturn days: SPY return of −1.77% or lower. On those days GLD rose 44% of the time; its average return has a 95% HAC interval of −0.36% to +0.21%.</span><button class="link-btn" type="button" data-toggle-table>Show data</button></div>
+          <div class="ex-table" hidden></div>
+        </figure>
+        <figure class="exhibit" data-ex="gold-forest">
+          <figcaption class="ex-head"><span class="ex-num">Exhibit 3</span><span class="ex-title">Gold's slope on crash days under seven specifications</span></figcaption>
+          <div class="legend"><span><i class="l1" style="border-radius:50%"></i>Estimate</span><span><i class="ln" style="background:var(--s1);opacity:.55"></i>95% confidence interval</span><span><i class="l2" style="border-radius:50%"></i>Significant at 5%</span></div>
+          <div class="chart" data-chart="gold-forest" role="img" aria-label="Downturn-day slope of gold on stocks. Main estimate minus 0.029, interval minus 0.27 to 0.22. Only the 2020 to 2025 subperiod is significant: plus 0.213, interval 0.08 to 0.35. Every other interval includes zero."></div>
+          <div class="ex-foot"><span>Slope = β + δ from Model 2. All rows use the full-sample 5% cutoff (−1.77%) except the 1% row (−3.52%). Newey-West HAC errors, 5 lags unless noted.</span><button class="link-btn" type="button" data-toggle-table>Show data</button></div>
+          <div class="ex-table" hidden></div>
+        </figure>
+        <div class="callout">
+          <h3>Takeaway</h3>
+          <p>Gold is useful because it rarely falls much when stocks do, but it is not insurance that pays out on the worst days. On an average crash day, a 90/10 mix of SPY and GLD lost 2.64% against 2.92% for SPY alone: gold helped by not falling, not by rising.</p>
+          <p>The role is not stable. From 2020 to 2025 gold fell with stocks on crash days, as in the March 2020 dash for cash (SPY −9.6%, GLD −4.0% on March 12) and the 2022 rate selloff. Limits: same-day co-movement, not cause and effect; the cutoff uses hindsight; no controls for rates or the dollar.</p>
+        </div>
+      </div>
+    </section>
+    <section class="p-sec">
+      <h2>Design</h2>
+      <div class="p-body">
+        <figure class="exhibit">
+          <figcaption class="ex-head"><span class="ex-num">Exhibit 4</span><span class="ex-title">Regression of GLD daily returns on SPY daily returns</span></figcaption>
+          <div class="ex-table" style="margin-top:0">
+            <table class="data">
+              <thead><tr><th></th><th class="num">Model 1: all days</th><th class="num">Model 2: crash split</th></tr></thead>
+              <tbody>
+                <tr><td style="white-space:nowrap">SPY slope, β</td><td class="num">0.051 (0.025)</td><td class="num">0.066 (0.029)</td></tr>
+                <tr><td style="white-space:nowrap">Crash-day change, δ</td><td class="num"></td><td class="num">−0.095 (0.128)</td></tr>
+                <tr><td style="white-space:nowrap">Crash-day slope, β + δ</td><td class="num"></td><td class="num"><b>−0.029 (0.125)</b></td></tr>
+                <tr><td style="white-space:nowrap">p: β + δ = 0 | δ = 0</td><td class="num"></td><td class="num">0.817 | 0.460</td></tr>
+                <tr><td style="white-space:nowrap">p: β = 0</td><td class="num">0.04</td><td class="num">0.02</td></tr>
+                <tr class="total"><td style="white-space:nowrap">R² | N</td><td class="num">0.003 | 5,283</td><td class="num">0.004 | 5,283</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="ex-foot"><span>Newey-West HAC standard errors with 5 lags in parentheses. In Model 2, β is the slope on other days, and the model also includes a crash-day dummy, γ. Model 1's positive, significant slope means gold is not a hedge in the strict sense.</span></div>
+        </figure>
+        <div class="eq" role="math" aria-label="Gold return on day t equals alpha plus beta times stock return plus gamma times D plus delta times stock return times D plus error.">r<sub>G,t</sub> = α + β r<sub>S,t</sub> + γ D<sub>t</sub> + δ (r<sub>S,t</sub> × D<sub>t</sub>) + ε<sub>t</sub></div>
+        <p class="note">D = 1 on the worst 5% of SPY days. β is gold's slope on other days, β + δ its slope on crash days. A slope of zero or below on crash days meets the weak safe-haven test; a clearly negative one would be a strong safe haven.</p>
+      </div>
+    </section>
+    <section class="p-sec">
+      <h2>Skills</h2>
+      <div class="p-body skills-two">
+        <div><h3>Technical</h3><ul class="tags"><li class="tag">Python</li><li class="tag">pandas</li><li class="tag">statsmodels</li><li class="tag">Time-series regression</li><li class="tag">Newey-West HAC errors</li><li class="tag">Robustness testing</li></ul></div>
+        <div><h3>Soft skills</h3><ul class="soft">
+          <li><b>Independence.</b> Scoped, coded and wrote it alone.</li>
+          <li><b>Honest reporting.</b> Reported that gold's protection weakened after 2020, instead of stopping at the headline.</li>
+          <li><b>Reproducibility.</b> One script rebuilds every table and figure, with data checks built in.</li>
+        </ul></div>
+      </div>
+    </section>
+    <section class="p-sec">
+      <h2>Files</h2>
+      <div class="p-body">
+        <div class="files">
+          <div class="file"><span class="file-ic">PDF</span><div>
+            <h3>Final paper</h3><p>5 pages: question, literature, method, results, robustness</p>
+            <div class="file-actions">
+              <a class="btn btn-small" href="doc-gold-safe-haven-paper.pdf" target="_blank" rel="noopener" data-view="gold">View paper</a>
+              <a class="btn btn-small btn-ghost" href="doc-gold-safe-haven-paper.pdf" download="Aella_Nguyen_Gold_Safe_Haven.pdf" data-dl>Download PDF</a>
+              <span class="dl-status" aria-live="polite"></span>
+            </div></div></div>
+          <div class="file"><span class="file-ic">ZIP</span><div>
+            <h3>Python code and results</h3><p>1 script, 7 result files, 2 figures, README; course data file not included</p>
+            <div class="file-actions">
+              <button class="btn btn-small" type="button" data-open-code="codebox-gold">View code</button>
+              <a class="btn btn-small btn-ghost" href="code-gold-safe-haven-python.zip" download="Aella_Nguyen_Gold_Safe_Haven_Python_Code.zip" data-dl data-embedded="zip-gold">Download ZIP</a>
+              <span class="dl-status" aria-live="polite"></span>
+            </div></div></div>
+        </div>
+        <details class="codebox" id="codebox-gold" data-src="src-gold"><summary>gold_safe_haven.py</summary><pre><code class="language-python" id="code-gold"></code></pre></details>
+      </div>
+    </section>
+    <nav class="p-next" aria-label="More projects"><a href="#minwage"><small>← Previous</small><b>Minimum wage and teen jobs</b></a><a class="nx" href="#factor"><small>Next →</small><b>Sales growth factor study</b></a></nav>
   </div>
 </article>
 
 <!-- ============ FACTOR ============ -->
 <article id="view-factor" class="view project" hidden>
   <div class="wrap">
-    <div class="crumbs"><a class="back" href="#work">← All projects</a><span class="crumb-pos">8 of 10</span></div>
+    <div class="crumbs"><a class="back" href="#work">← All projects</a><span class="crumb-pos">9 of 11</span></div>
     <header class="p-head">
       <div>
         <span class="cat cat-inv">Factor research · Team project</span>
@@ -2443,14 +2605,14 @@ body::before{background:#002941}
         </ul></div>
       </div>
     </section>
-    <nav class="p-next" aria-label="More projects"><a href="#minwage"><small>← Previous</small><b>Minimum wage and teen jobs</b></a><a class="nx" href="#fidelity"><small>Next →</small><b>A $100K client portfolio</b></a></nav>
+    <nav class="p-next" aria-label="More projects"><a href="#gold"><small>← Previous</small><b>Gold as a safe haven for stocks</b></a><a class="nx" href="#fidelity"><small>Next →</small><b>A $100K client portfolio</b></a></nav>
   </div>
 </article>
 
 <!-- ============ FIDELITY ============ -->
 <article id="view-fidelity" class="view project" hidden>
   <div class="wrap">
-    <div class="crumbs"><a class="back" href="#work">← All projects</a><span class="crumb-pos">9 of 10</span></div>
+    <div class="crumbs"><a class="back" href="#work">← All projects</a><span class="crumb-pos">10 of 11</span></div>
     <header class="p-head">
       <div>
         <span class="cat cat-inv">Job simulation · Fidelity International</span>
@@ -2505,7 +2667,7 @@ body::before{background:#002941}
 <!-- ============ TSLA ============ -->
 <article id="view-tsla" class="view project" hidden>
   <div class="wrap">
-    <div class="crumbs"><a class="back" href="#work">← All projects</a><span class="crumb-pos">10 of 10</span></div>
+    <div class="crumbs"><a class="back" href="#work">← All projects</a><span class="crumb-pos">11 of 11</span></div>
     <header class="p-head">
       <div>
         <span class="cat cat-inv">Quant research · Summer 2025</span>
@@ -2563,7 +2725,7 @@ body::before{background:#002941}
 </article>
 </main>
 
-<footer class="foot"><div class="wrap foot-in"><span>© 2026 Aella Nguyen</span><span>Updated Nov. 2026</span></div></footer>
+<footer class="foot"><div class="wrap foot-in"><span>© 2026 Aella Nguyen</span><span>Updated Dec. 2026</span></div></footer>
 
 <div class="tip" id="tip" aria-hidden="true" hidden></div>
 
@@ -2880,386 +3042,847 @@ print("\nDONE. Open this folder:", OUT)
 print("Start with 00_READ_ME_FIRST.txt and 02_ytd_executive_summary.csv (when available).")
 </script>
 <script type="text/plain" id="src-minwage">
-*******************************************************
-* ECON 352 Milestone 3
-* Step 5: Main stacked DiD results + event study
-*
-* FINAL ANALYSIS:
-* Model 1 (main):
-*   emp_rate on treat_post
-*   + state-by-stack fixed effects
-*   + calendar-month-by-stack fixed effects
-*
-* Model 2 (robustness):
-*   same model + female and age composition controls
-*
-* Inference:
-*   - conventional SEs clustered by state
-*   - wild cluster bootstrap p-values by state
-*
-* Event study:
-*   - monthly event-time indicators from -12 to +11
-*   - month -1 omitted as reference period
-*******************************************************
+/* ECON 352: Final analysis replication code (recovered and edited).
+AI: The successful run was generated with AI assistance (see original log
+comments); ChatGPT (GPT-6.2) extracted the echoed commands on Dec 8, 2026.
+Compare against your original FINAL_01_RUN.do and disclose actual AI use.
+The analysis commands completed successfully in the student's Stata run
+on December 9, 2026 (18:38:53 to 18:42:25; FINAL_RUN.log).
+For submission, only the machine-specific cd command and this header were
+changed after that run. The analysis requires the supplied full
+M4_stacked_with_population.dta, NOT Restricted_sample.dta.
+Set the working directory to the folder containing this file and the supplied analytic dataset. Run in Stata 17.
+No raw data or build step is required to reproduce the analysis from the supplied dataset.
+Paper order: Table 1, Figure 1, Table 2, elasticity conversion, Figure 2,
+Tables A1-A5, then Figures A1-A3. The tests for Table A2 are computed before
+exporting the appendix figures. AI: GPT-6 and GPT-6.2 assisted data processing,
+model code, diagnostics, debugging, and the Dec 9 paper-order edits below.
+*/
+* Before running: set Stata's working directory to the extracted submission folder.
 
+version 17
 clear all
 set more off
-capture log close
+set scheme s2mono
+capture graph set window fontface "Times New Roman"
+capture log close _all
+capture mkdir "final_outputs"
+log using "final_outputs/FINAL_RUN.log", text replace
+use "M4_stacked_with_population.dta", clear
+isid stack statefip tm
+assert _N == 10008
+assert !missing(emp_rate,treat_post,state_stack,time_stack,stack_weight,pop_stack_weight,statefip,teen_population)
+assert stack_weight>0 & pop_stack_weight>0
+bysort state_stack (event_time): assert _N==24 & event_time==_n-13
+count if treat==1 & event_time==0
+local n_events=r(N)
+assert `n_events'==33
+* AI-assisted sample checks used in the Data section and Table 2.
+quietly levelsof statefip if treat==1, local(treated_states)
+local n_treated : word count `treated_states'
+quietly levelsof stack, local(all_cohorts)
+local n_cohorts : word count `all_cohorts'
+quietly levelsof statefip, local(all_states)
+local n_states : word count `all_states'
+assert `n_treated'==26 & `n_cohorts'==11 & `n_states'==51
 
-cd "H:\Private\ECON 352\ECON352_Milestone2"
+* AI-assisted helper: recompute corrective weights when the sample changes.
+* Remove cohorts lacking either treated units or controls. Never reuse old weights.
+program define final_weights
+    tempvar tag nt nc tt ct
+    egen byte `tag'=tag(stack statefip)
+    bysort stack: egen double `nt'=total(`tag'*(treat==1))
+    bysort stack: egen double `nc'=total(`tag'*(treat==0))
+    drop if `nt'==0 | `nc'==0
+    egen double `tt'=total(`tag'*(treat==1))
+    egen double `ct'=total(`tag'*(treat==0))
+    replace stack_weight=1 if treat==1
+    replace stack_weight=(`nt'/`tt')/(`nc'/`ct') if treat==0
+    replace pop_stack_weight=stack_weight*teen_population
+    assert stack_weight>0 & pop_stack_weight>0
+end
 
-log using "05B_main_results_eventstudy.log", text replace
+* AI-assisted helper: standard event-study model, M4 FE and state clustering.
+program define final_es, rclass
+    syntax , WEIGHT(varname) PREFIX(string) [TESTONLY]
+    local leads ""
+    local lags ""
+    forvalues j=12(-1)2 {
+        tempvar lead`j'
+        gen byte `lead`j''=treat==1 & event_time==-`j'
+        local leads "`leads' `lead`j''"
+    }
+    tempvar e0
+    gen byte `e0'=treat==1 & event_time==0
+    forvalues j=1/11 {
+        tempvar lag`j'
+        gen byte `lag`j''=treat==1 & event_time==`j'
+        local lags "`lags' `lag`j''"
+    }
+    quietly regress emp_rate `leads' `e0' `lags' i.state_stack i.time_stack [pw=`weight'], vce(cluster statefip)
+    local df=e(df_r)
+    local n=e(N)
+    local g=e(N_clust)
+    test `leads'
+    local p_all=r(p)
+    local f_all=r(F)
+    * -6 through -2: validation months when restriction used -12 through -7.
+    test `lead6' `lead5' `lead4' `lead3' `lead2'
+    local p_hold=r(p)
+    local f_hold=r(F)
+    if "`testonly'" != "" {
+        return scalar pre_p=`p_all'
+        return scalar holdout_p=`p_hold'
+        return scalar pre_F=`f_all'
+        return scalar holdout_F=`f_hold'
+        exit
+    }
+    local crit=invttail(`df',.025)
+    tempfile es
+    tempname h
+    postfile `h' int month double beta_pp se_pp low95_pp high95_pp using `es', replace
+    forvalues j=12(-1)2 {
+        post `h' (-`j') (100*_b[`lead`j'']) (100*_se[`lead`j'']) (100*(_b[`lead`j'']-`crit'*_se[`lead`j''])) (100*(_b[`lead`j'']+`crit'*_se[`lead`j'']))
+    }
+    post `h' (-1) (0) (0) (0) (0)
+    post `h' (0) (100*_b[`e0']) (100*_se[`e0']) (100*(_b[`e0']-`crit'*_se[`e0'])) (100*(_b[`e0']+`crit'*_se[`e0']))
+    forvalues j=1/11 {
+        post `h' (`j') (100*_b[`lag`j'']) (100*_se[`lag`j'']) (100*(_b[`lag`j'']-`crit'*_se[`lag`j''])) (100*(_b[`lag`j'']+`crit'*_se[`lag`j'']))
+    }
+    postclose `h'
+    preserve
+        use `es', clear
+        sort month
+        gen double pretrend_p=`p_all'
+        gen double holdout_p=`p_hold'
+        gen double pretrend_F=`f_all'
+        gen double holdout_F=`f_hold'
+        gen long N=`n'
+        gen int clusters=`g'
+        export delimited using "final_outputs/`prefix'.csv", replace
+        twoway (rcap low95_pp high95_pp month if month!=-1, lcolor(gs8)) ///
+               (scatter beta_pp month if month!=-1, mcolor(black)) ///
+               (scatter beta_pp month if month==-1, msymbol(Oh) mcolor(black)), ///
+            yline(0, lcolor(gs7)) xline(-.5, lcolor(gs8) lpattern(dash)) ///
+            xlabel(-12(2)10 11) xtitle("Months relative to wage increase") ///
+            ytitle("Teen employment effect (percentage points)") ///
+            legend(off) graphregion(color(white)) plotregion(color(white))
+        graph export "final_outputs/`prefix'.png", width(2400) replace
+    restore
+    return scalar pre_p=`p_all'
+    return scalar holdout_p=`p_hold'
+end
 
-*******************************************************
-* 0. MAKE SURE BOOTTEST IS AVAILABLE
-*******************************************************
-
-* Stata 17 compatibility:
-* The newest SSC boottest build may contain a Mata library compiled
-* under a newer Stata version. Pin version 3.0.2, which the official
-* boottest help file provides as a directly installable older release.
-
-capture ado uninstall boottest
-
-net install boottest, replace ///
-    from("https://raw.github.com/droodman/boottest/v3.0.2")
-
-which boottest
-
-*******************************************************
-* 1. OPEN FINAL CLEAN STACKED SAMPLE
-*******************************************************
-
-use "M3_stacked_DiD_final_clean12.dta", clear
-
-count
-display "Expected analysis rows = 10,008. Actual = " r(N)
-
-egen state_tag_check = tag(statefip)
-count if state_tag_check
-display "Expected unique states/DC = 51. Actual = " r(N)
-drop state_tag_check
-
-*******************************************************
-* 2. MAIN STACKED DID: MODEL 1
-*    No demographic composition controls
-*******************************************************
-
-display "=================================================="
-display "MODEL 1: MAIN STACKED DID"
-display "=================================================="
-
-reg emp_rate ///
-    treat_post ///
-    i.state_stack ///
-    i.time_stack ///
-    [pw=stack_weight], ///
-    vce(cluster statefip)
-
-scalar b1  = _b[treat_post]
-scalar se1 = _se[treat_post]
-scalar pcluster1 = 2*ttail(e(df_r), abs(b1/se1))
-scalar N1 = e(N)
-scalar clusters1 = e(N_clust)
-
-display "Main coefficient = " %9.6f b1
-display "Clustered SE = " %9.6f se1
-display "Clustered p-value = " %9.6f pcluster1
-display "Effect in percentage points = " %9.3f (100*b1)
-
-* Wild cluster bootstrap inference
-boottest treat_post, ///
-    cluster(statefip) ///
-    reps(9999) ///
-    seed(3522026) ///
-    nograph
-
-scalar pwild1 = r(p)
-
-display "Wild-cluster-bootstrap p-value = " %9.6f pwild1
-
-*******************************************************
-* 3. MODEL 2: ADD DEMOGRAPHIC COMPOSITION CONTROLS
-*******************************************************
-
-display "=================================================="
-display "MODEL 2: WITH DEMOGRAPHIC COMPOSITION CONTROLS"
-display "=================================================="
-
-reg emp_rate ///
-    treat_post ///
-    female_share ///
-    age17_share age18_share age19_share ///
-    i.state_stack ///
-    i.time_stack ///
-    [pw=stack_weight], ///
-    vce(cluster statefip)
-
-scalar b2  = _b[treat_post]
-scalar se2 = _se[treat_post]
-scalar pcluster2 = 2*ttail(e(df_r), abs(b2/se2))
-scalar N2 = e(N)
-scalar clusters2 = e(N_clust)
-
-display "Controlled coefficient = " %9.6f b2
-display "Clustered SE = " %9.6f se2
-display "Clustered p-value = " %9.6f pcluster2
-display "Effect in percentage points = " %9.3f (100*b2)
-
-boottest treat_post, ///
-    cluster(statefip) ///
-    reps(9999) ///
-    seed(3522027) ///
-    nograph
-
-scalar pwild2 = r(p)
-
-display "Wild-cluster-bootstrap p-value = " %9.6f pwild2
-
-*******************************************************
-* 4. EXPORT MAIN RESULTS FOR MANUSCRIPT TABLE
-*******************************************************
-
-tempfile mainresults
-tempname mainhandle
-
-postfile `mainhandle' ///
-    str35 model ///
-    double coefficient ///
-    double clustered_se ///
-    double clustered_p ///
-    double wild_bootstrap_p ///
-    double observations ///
-    double state_clusters ///
-    using `mainresults', replace
-
-post `mainhandle' ///
-    ("Model 1: Main stacked DiD") ///
-    (b1) (se1) (pcluster1) (pwild1) (N1) (clusters1)
-
-post `mainhandle' ///
-    ("Model 2: + demographic controls") ///
-    (b2) (se2) (pcluster2) (pwild2) (N2) (clusters2)
-
-postclose `mainhandle'
-
+* ----------------------------------------------------------------------
+* TABLE 1: analytic sample descriptive statistics (M4 corrective weights).
+* AI-assisted reproduction of original M4 descriptive calculations.
+* ----------------------------------------------------------------------
+tempfile desc
+tempname t1
+postfile `t1' str12 sample str24 variable double N mean sd min max using `desc', replace
+foreach group in All Treated Control {
+    local cond "1"
+    if "`group'"=="Treated" local cond "treat==1"
+    if "`group'"=="Control" local cond "treat==0"
+    foreach v in emp_rate female_share age17_share age18_share age19_share min_mw cell_n teen_population {
+        quietly summarize `v' if `cond' [aw=stack_weight]
+        local scale=1
+        if inlist("`v'","emp_rate","female_share","age17_share","age18_share","age19_share") local scale=100
+        post `t1' ("`group'") ("`v'") (r(N)) (`scale'*r(mean)) (`scale'*r(sd)) (`scale'*r(min)) (`scale'*r(max))
+    }
+}
+postclose `t1'
 preserve
-    use `mainresults', clear
+    use `desc', clear
+    export delimited using "final_outputs/Table1.csv", replace
+restore
+preserve
+    egen byte tag=tag(statefip tm)
+    count if tag
+    assert r(N)==4622
+    summarize cell_n if tag, detail
+    egen byte tagunit=tag(stack statefip)
+    tab treat if tagunit
+    tab treat
+restore
 
-    gen effect_percentage_points = 100*coefficient
+* FIGURE 1: raw rates by relative month, same corrective weights as Table 1.
+* AI-assisted graph recreation; caption and source go in the manuscript.
+preserve
+    collapse (mean) emp_rate [aw=stack_weight], by(treat event_time)
+    gen double employment_pct=100*emp_rate
+    export delimited using "final_outputs/Figure1.csv", replace
+    twoway (connected employment_pct event_time if treat==1, lcolor(black) mcolor(black) msymbol(O)) ///
+           (connected employment_pct event_time if treat==0, lcolor(black) lpattern(dash) mcolor(black) msymbol(none)), ///
+        xline(0, lpattern(dash) lcolor(gs8)) xlabel(-12(2)10 11) ///
+        xtitle("Months relative to wage increase") ytitle("Teen employment rate (%)") ///
+        legend(order(1 "Treated state-events" 2 "Clean controls") rows(1)) graphregion(color(white))
+    graph export "final_outputs/Figure1.png", width(2400) replace
+restore
 
-    order model coefficient effect_percentage_points ///
-          clustered_se clustered_p wild_bootstrap_p ///
-          observations state_clusters
+* TABLE 2: original four specifications, unchanged from M4.
+* AI-assisted code: reproduce estimates and both 90% and 95% intervals.
+tempfile main
+tempname t2
+postfile `t2' int model byte popweight demographics double beta_pp se_pp p lo95_pp hi95_pp lo90_pp hi90_pp mean_pct pretreated_pct N clusters using `main', replace
+forvalues m=1/4 {
+    local pop=(`m'>=3)
+    local dem=inlist(`m',2,4)
+    local w "stack_weight"
+    if `pop' local w "pop_stack_weight"
+    local x ""
+    if `dem' local x "female_share age17_share age18_share age19_share"
+    quietly regress emp_rate treat_post `x' i.state_stack i.time_stack [pw=`w'], vce(cluster statefip)
+    local b=_b[treat_post]*100
+    local se=_se[treat_post]*100
+    local p=2*ttail(e(df_r),abs(`b'/`se'))
+    local c95=invttail(e(df_r),.025)
+    local c90=invttail(e(df_r),.05)
+    local n=e(N)
+    local g=e(N_clust)
+    quietly summarize emp_rate [aw=`w']
+    local y=100*r(mean)
+    quietly summarize emp_rate if treat==1 & post==0 [aw=`w']
+    local pre=100*r(mean)
+    post `t2' (`m') (`pop') (`dem') (`b') (`se') (`p') (`b'-`c95'*`se') (`b'+`c95'*`se') (`b'-`c90'*`se') (`b'+`c90'*`se') (`y') (`pre') (`n') (`g')
+    if `m'==1 scalar orig_eq=`b'
+    if `m'==3 scalar orig_pop=`b'
+}
+postclose `t2'
+preserve
+    use `main', clear
+    gen int events=`n_events'
+    gen int cohorts=`n_cohorts'
+    gen int treated_states=`n_treated'
+    export delimited using "final_outputs/Table2.csv", replace
+    list model beta_pp se_pp p lo95_pp hi95_pp, noobs
+restore
+assert abs(orig_eq-.108556)<.001
+assert abs(orig_pop-.812301)<.001
 
+* Also calculate the approximate historical M4 elasticity conversion.
+* AI-assisted conversion of Table 2 for section 3.1; not directly estimated.
+tempvar focal_pct
+gen double `focal_pct'=100*mw_change/(min_mw-mw_change) if treat==1 & event_time==0
+quietly summarize `focal_pct' if treat==1 & event_time==0
+local avg_wage_pct=r(mean)
+preserve
+    use `main', clear
+    gen double avg_event_wage_pct=`avg_wage_pct'
+    gen double implied_elasticity=(beta_pp/pretreated_pct)/(avg_event_wage_pct/100)
+    gen double implied_lo95=(lo95_pp/pretreated_pct)/(avg_event_wage_pct/100)
+    gen double implied_hi95=(hi95_pp/pretreated_pct)/(avg_event_wage_pct/100)
+    export delimited using "final_outputs/ApproximateElasticities.csv", replace
+restore
+drop `focal_pct'
+
+* FIGURE 2: population-weighted event study (appendix figures exported later).
+* AI-assisted extension; identical fixed effects and reference period.
+final_es, weight(pop_stack_weight) prefix(Figure2_Population)
+local pp0=r(pre_p)
+local ph0=r(holdout_p)
+
+* TABLE A1: qualifying event audit (AI-assisted).
+preserve
+    keep if treat==1 & event_time==0
+    gen double wage_before=min_mw-mw_change
+    gen double increase_pct=100*mw_change/wage_before
+    gen byte at_least10=increase_pct>=10
+    sort stack statefip
+    format stack %tm
+    keep statefip statename stateabb year month stack wage_before min_mw mw_change increase_pct at_least10
+    rename min_mw wage_after
+    rename mw_change increase_dollars
+    export delimited using "final_outputs/TableA1_Events.csv", replace
+    summarize increase_pct, detail
+    summarize increase_dollars, detail
+    tab at_least10
+    tab month
+    bysort statefip: gen number_events=_N
+    tab number_events
+    * Cannot identify statutory indexing vs legislation from amounts alone.
+restore
+
+* AI-assisted pre-tests for Table A2; Figure A1 is exported in paper order later.
+final_es, weight(stack_weight) prefix(FigureA1_EqualState) testonly
+local ep0=r(pre_p)
+local eh0=r(holdout_p)
+
+* ----------------------------------------------------------------------
+* TABLE A2: restricted controls, early-pre-period slope matching.
+* AI-assisted proposed diagnostic, NOT a guaranteed fix for parallel trends.
+* Design: within each cohort rank eligible clean controls by distance between
+* their -12..-7 employment slope and the equally weighted treated mean slope.
+* Retain nearest half (ceiling), ties broken by state FIPS; keep all treated.
+* Select using early months only; examine later pre-period -6..-2 vs -1.
+* Recompute weights. This is a different sample and may change the estimand.
+* ----------------------------------------------------------------------
+tempfile restrict_units full_sample
+save `full_sample'
+preserve
+    keep state_stack stack statefip treat event_time emp_rate
+    * Six equally spaced months have sum of squared centered times = 17.5.
+    gen double cross=cond(inrange(event_time,-12,-7),(event_time+9.5)*emp_rate,0)
+    bysort state_stack: egen double early_slope=total(cross)
+    replace early_slope=early_slope/17.5
+    bysort state_stack: keep if _n==1
+    bysort stack: egen double target_slope=mean(cond(treat==1,early_slope,.))
+    gen double distance=abs(early_slope-target_slope)
+    bysort stack: egen int controls=total(treat==0)
+    bysort stack treat (distance statefip): gen int rank=_n
+    gen byte selected=treat==1 | (treat==0 & rank<=ceil(controls/2))
+    format stack %tm
+    export delimited using "final_outputs/Restricted_control_selection.csv", replace
+    keep state_stack selected
+    save `restrict_units'
+restore
+preserve
+    merge m:1 state_stack using `restrict_units', assert(match) nogen
+    keep if selected
+    final_weights
+    egen byte unit=tag(stack statefip)
+    egen byte st=tag(statefip)
+    egen byte co=tag(stack)
+    count if unit & treat==1
+    local nt=r(N)
+    count if unit & treat==0
+    local nc=r(N)
+    count if st
+    local ns=r(N)
+    count if co
+    local nco=r(N)
+    save "final_outputs/Restricted_sample.dta", replace
+    tempfile restricted
+    tempname rh
+    postfile `rh' str16 weighting double beta_pp se_pp p lo95_pp hi95_pp N clusters treated_units control_units states cohorts using `restricted', replace
+    foreach w in stack_weight pop_stack_weight {
+        quietly regress emp_rate treat_post i.state_stack i.time_stack [pw=`w'], vce(cluster statefip)
+        local b=100*_b[treat_post]
+        local s=100*_se[treat_post]
+        local c=invttail(e(df_r),.025)
+        post `rh' ("`w'") (`b') (`s') (2*ttail(e(df_r),abs(`b'/`s'))) (`b'-`c'*`s') (`b'+`c'*`s') (e(N)) (e(N_clust)) (`nt') (`nc') (`ns') (`nco')
+    }
+    postclose `rh'
+    use `restricted', clear
+    export delimited using "final_outputs/TableA2_Restricted.csv", replace
+restore
+use "final_outputs/Restricted_sample.dta", clear
+* AI-assisted Table A2: compute all joint tests without exporting appendix figures yet.
+final_es, weight(pop_stack_weight) prefix(FigureA2_RestrictedPopulation) testonly
+local pp1=r(pre_p)
+local ph1=r(holdout_p)
+final_es, weight(stack_weight) prefix(FigureA3_RestrictedEqualState) testonly
+local ep1=r(pre_p)
+local eh1=r(holdout_p)
+clear
+set obs 4
+gen str24 specification=""
+replace specification="Original population" in 1
+replace specification="Original equal-state" in 2
+replace specification="Restricted population" in 3
+replace specification="Restricted equal-state" in 4
+gen double pretrend_p=.
+gen double holdout_p=.
+replace pretrend_p=`pp0' in 1
+replace holdout_p=`ph0' in 1
+replace pretrend_p=`ep0' in 2
+replace holdout_p=`eh0' in 2
+replace pretrend_p=`pp1' in 3
+replace holdout_p=`ph1' in 3
+replace pretrend_p=`ep1' in 4
+replace holdout_p=`eh1' in 4
+export delimited using "final_outputs/TableA2_PretrendTests.csv", replace
+use `full_sample', clear
+
+* ----------------------------------------------------------------------
+* TABLE A3: test the difference between the two estimates, accounting for
+* covariance. AI-assisted joint regression with two copies of same data.
+* Each equation has separate state-by-cohort and time-by-cohort FE, and
+* its own weights. Clustering by ORIGINAL state connects the two equations.
+* Weighted FWL below avoids the Stata/BE matrix-size limit.
+* ----------------------------------------------------------------------
+preserve
+    expand 2, gen(spec)
+    gen double weight=cond(spec==0,stack_weight,pop_stack_weight)
+    * Within-equation rescaling doesn't change WLS coefficients.
+    bysort spec: egen double wmean=mean(weight)
+    replace weight=weight/wmean
+    gen double x_equal=treat_post*(spec==0)
+    gen double x_pop=treat_post*(spec==1)
+    egen long eq_state=group(spec state_stack)
+    egen long eq_time=group(spec time_stack)
+
+    * AI-assisted Stata BE compatibility fix:
+    * Weighted Frisch-Waugh-Lovell residualization.
+    * Preserve separate fixed effects and cross-equation covariance.
+
+    gen double y_res = .
+    local kfull = 0
+
+    forvalues s = 0/1 {
+        tempvar yr xr
+
+        quietly regress emp_rate i.state_stack i.time_stack ///
+            if spec==`s' [aw=weight]
+
+        local kfull = `kfull' + e(N) - e(df_r) + 1
+
+        quietly predict double `yr' if e(sample), residuals
+        quietly replace y_res = `yr' if spec==`s'
+
+        quietly regress treat_post i.state_stack i.time_stack ///
+            if spec==`s' [aw=weight]
+
+        quietly predict double `xr' if e(sample), residuals
+
+        if `s'==0 {
+            quietly replace x_equal = `xr' if spec==0
+        }
+
+        if `s'==1 {
+            quietly replace x_pop = `xr' if spec==1
+        }
+
+        drop `yr' `xr'
+    }
+
+    assert !missing(y_res,x_equal,x_pop)
+
+    * Restore the full-model finite-sample VCE correction.
+    capture program drop final_joint_fwl
+
+    program define final_joint_fwl, eclass
+        args kfull
+
+        quietly regress y_res x_equal x_pop ///
+            [pw=weight], vce(cluster statefip)
+
+        tempname Vadjusted
+
+        matrix `Vadjusted' = e(V) * ///
+            ((e(N)-3)/(e(N)-`kfull'))
+
+        ereturn repost V=`Vadjusted'
+    end
+
+    final_joint_fwl `kfull'
+
+    * Verify that both original coefficients are preserved.
+    assert abs(100*_b[x_equal]-orig_eq)<.001
+    assert abs(100*_b[x_pop]-orig_pop)<.001
+
+    * Formal difference test in percentage points.
+    lincom x_pop-x_equal
+    tempfile gap
+    tempname gh
+    postfile `gh' double equal_pp pop_pp gap_pp se_gap_pp p_gap lo95_pp hi95_pp clusters using `gap', replace
+    post `gh' (100*_b[x_equal]) (100*_b[x_pop]) (100*r(estimate)) (100*r(se)) (r(p)) (100*r(lb)) (100*r(ub)) (e(N_clust))
+    postclose `gh'
+    use `gap', clear
+    export delimited using "final_outputs/TableA3_WeightGapTest.csv", replace
     list, noobs
-
-    export delimited using ///
-        "05B_main_regression_results.csv", replace
 restore
 
-*******************************************************
-* 5. CREATE MONTHLY EVENT-STUDY VARIABLES
-*
-* Reference period = event month -1.
-*******************************************************
-
-* Pre-treatment months: -12 through -2
-forvalues k = 12(-1)2 {
-    gen byte lead`k' = ///
-        (treat == 1 & event_time == -`k')
+* TABLE A4: Influence audit: drop one state everywhere, or one entire cohort.
+* AI-assisted diagnostic. Recompute corrective weights after each deletion.
+* Point estimates from areg; no inference on ranks; deletions change sample.
+* These loops can take time in Stata; progress printed for each deletion.
+tempfile infl
+tempname ih
+postfile `ih' str8 type str28 omitted double equal_pp pop_pp gap_pp gap_change_pp N events using `infl', replace
+levelsof statefip, local(states)
+foreach s of local states {
+    quietly levelsof stateabb if statefip==`s', local(ab) clean
+    display "Influence: omit state `ab'"
+    preserve
+        drop if statefip==`s'
+        quietly final_weights
+        quietly areg emp_rate treat_post i.time_stack [pw=stack_weight], absorb(state_stack)
+        local a=100*_b[treat_post]
+        quietly areg emp_rate treat_post i.time_stack [pw=pop_stack_weight], absorb(state_stack)
+        local b=100*_b[treat_post]
+        local n=e(N)
+        quietly count if treat==1 & event_time==0
+        post `ih' ("state") ("`ab'") (`a') (`b') (`b'-`a') (`b'-`a'-(orig_pop-orig_eq)) (`n') (r(N))
+    restore
 }
-
-* Treatment month 0
-gen byte event0 = ///
-    (treat == 1 & event_time == 0)
-
-* Post-treatment months +1 through +11
-forvalues k = 1/11 {
-    gen byte lag`k' = ///
-        (treat == 1 & event_time == `k')
+levelsof stack, local(cohorts)
+foreach c of local cohorts {
+    local label : display %tm `c'
+    display "Influence: omit cohort `label'"
+    preserve
+        drop if stack==`c'
+        quietly final_weights
+        quietly areg emp_rate treat_post i.time_stack [pw=stack_weight], absorb(state_stack)
+        local a=100*_b[treat_post]
+        quietly areg emp_rate treat_post i.time_stack [pw=pop_stack_weight], absorb(state_stack)
+        local b=100*_b[treat_post]
+        local n=e(N)
+        quietly count if treat==1 & event_time==0
+        post `ih' ("cohort") ("`label'") (`a') (`b') (`b'-`a') (`b'-`a'-(orig_pop-orig_eq)) (`n') (r(N))
+    restore
 }
-
-*******************************************************
-* 6. EVENT-STUDY REGRESSION
-*
-* No demographic controls in the main event study.
-* Month -1 is omitted.
-*******************************************************
-
-display "=================================================="
-display "EVENT STUDY: REFERENCE MONTH = -1"
-display "=================================================="
-
-reg emp_rate ///
-    lead12 lead11 lead10 lead9 lead8 lead7 ///
-    lead6 lead5 lead4 lead3 lead2 ///
-    event0 ///
-    lag1 lag2 lag3 lag4 lag5 lag6 ///
-    lag7 lag8 lag9 lag10 lag11 ///
-    i.state_stack ///
-    i.time_stack ///
-    [pw=stack_weight], ///
-    vce(cluster statefip)
-
-*******************************************************
-* 7. JOINT PRE-TREND TEST
-*******************************************************
-
-display "=================================================="
-display "PRE-TREND TEST: ALL LEADS -12 TO -2 = 0"
-display "=================================================="
-
-test ///
-    lead12 lead11 lead10 lead9 lead8 lead7 ///
-    lead6 lead5 lead4 lead3 lead2
-
-scalar pretrend_cluster_p = r(p)
-
-display "Conventional clustered joint pre-trend p-value = " ///
-    %9.6f pretrend_cluster_p
-
-boottest ///
-    lead12 lead11 lead10 lead9 lead8 lead7 ///
-    lead6 lead5 lead4 lead3 lead2, ///
-    cluster(statefip) ///
-    reps(9999) ///
-    seed(3522028) ///
-    nograph
-
-scalar pretrend_wild_p = r(p)
-
-display "Wild-bootstrap joint pre-trend p-value = " ///
-    %9.6f pretrend_wild_p
-
-*******************************************************
-* 8. EXPORT EVENT-STUDY COEFFICIENTS
-*******************************************************
-
-tempfile esresults
-tempname eshandle
-
-postfile `eshandle' ///
-    int event_time ///
-    double coefficient ///
-    double clustered_se ///
-    double ci_low ///
-    double ci_high ///
-    using `esresults', replace
-
-* Leads -12 through -2
-forvalues k = 12(-1)2 {
-
-    scalar btmp = _b[lead`k']
-    scalar setmp = _se[lead`k']
-
-    post `eshandle' ///
-        (-`k') ///
-        (btmp) ///
-        (setmp) ///
-        (btmp - 1.96*setmp) ///
-        (btmp + 1.96*setmp)
-}
-
-* Reference month -1
-post `eshandle' (-1) (0) (0) (0) (0)
-
-* Treatment month 0
-scalar btmp = _b[event0]
-scalar setmp = _se[event0]
-
-post `eshandle' ///
-    (0) ///
-    (btmp) ///
-    (setmp) ///
-    (btmp - 1.96*setmp) ///
-    (btmp + 1.96*setmp)
-
-* Lags +1 through +11
-forvalues k = 1/11 {
-
-    scalar btmp = _b[lag`k']
-    scalar setmp = _se[lag`k']
-
-    post `eshandle' ///
-        (`k') ///
-        (btmp) ///
-        (setmp) ///
-        (btmp - 1.96*setmp) ///
-        (btmp + 1.96*setmp)
-}
-
-postclose `eshandle'
-
-*******************************************************
-* 9. CREATE EVENT-STUDY FIGURE
-*******************************************************
-
+postclose `ih'
 preserve
-
-    use `esresults', clear
-    sort event_time
-
-    gen coefficient_pp = 100*coefficient
-    gen ci_low_pp = 100*ci_low
-    gen ci_high_pp = 100*ci_high
-
-    export delimited using ///
-        "05B_eventstudy_results.csv", replace
-
-    twoway ///
-        (rcap ci_low_pp ci_high_pp event_time) ///
-        (scatter coefficient_pp event_time), ///
-        xline(-0.5, lpattern(dash)) ///
-        yline(0, lpattern(solid)) ///
-        xlabel(-12(1)11, labsize(small)) ///
-        xtitle("Months Relative to Minimum-Wage Increase") ///
-        ytitle("Effect on Teen Employment (percentage points)") ///
-        title("Figure 2. Event-Study Estimates") ///
-        subtitle("Substantial Minimum-Wage Increases of at Least $0.25") ///
-        note("Reference period is month -1. 95% confidence intervals use state-clustered SEs.") ///
-        legend(off) ///
-        graphregion(color(white))
-
-    graph export ///
-        "05B_Figure2_event_study.png", ///
-        width(2400) replace
-
+    use `infl', clear
+    gen double absolute_gap_change=abs(gap_change_pp)
+    gsort type -absolute_gap_change
+    export delimited using "final_outputs/TableA4_Influence.csv", replace
+    * AI-assisted summary of deletion ranges reported in Section 3.3.
+    tabstat pop_pp gap_pp, by(type) statistics(min max)
+    assert gap_pp>0
 restore
 
-*******************************************************
-* 10. FINAL SUMMARY TO LOG
-*******************************************************
+* ----------------------------------------------------------------------
+* TABLE A5: Size heterogeneity.
+* AI-assisted computations; 10% split specified as a sensitivity threshold,
+* not chosen from estimated outcome effects. No continuous-dose causal claim.
+* ----------------------------------------------------------------------
+bysort state_stack: egen double event_pct=max(cond(treat==1 & event_time==0,100*mw_change/(min_mw-mw_change),.))
+replace event_pct=0 if treat==0
+assert !missing(event_pct)
+gen byte post_small=treat_post==1 & event_pct<10
+gen byte post_large=treat_post==1 & event_pct>=10
+assert post_small+post_large==treat_post
+* 1 unit is a 10 percent wage increase, not 10 percentage points of employment.
+gen double post_dose=treat_post*event_pct/10
+* Export both subgroup point estimates AND formal difference (correlated).
+* With only 33 events, treat both as exploratory. Size is not randomly assigned.
+tempfile dose
+tempname dh
+postfile `dh' str18 weighting str26 term double beta_pp se_pp p lo95_pp hi95_pp N clusters using `dose', replace
+foreach w in stack_weight pop_stack_weight {
+    quietly regress emp_rate post_small post_large i.state_stack i.time_stack [pw=`w'], vce(cluster statefip)
+    local n=e(N)
+    local g=e(N_clust)
+    foreach term in post_small post_large {
+        quietly lincom `term'
+        post `dh' ("`w'") ("`term'") (100*r(estimate)) (100*r(se)) (r(p)) (100*r(lb)) (100*r(ub)) (`n') (`g')
+    }
+    quietly lincom post_large-post_small
+    post `dh' ("`w'") ("large_minus_small") (100*r(estimate)) (100*r(se)) (r(p)) (100*r(lb)) (100*r(ub)) (`n') (`g')
+    quietly regress emp_rate post_dose i.state_stack i.time_stack [pw=`w'], vce(cluster statefip)
+    local n=e(N)
+    local g=e(N_clust)
+    quietly lincom post_dose
+    post `dh' ("`w'") ("dose_per_10pct_wage") (100*r(estimate)) (100*r(se)) (r(p)) (100*r(lb)) (100*r(ub)) (`n') (`g')
+}
+postclose `dh'
+preserve
+    use `dose', clear
+    export delimited using "final_outputs/TableA5_TreatmentSize.csv", replace
+    list, noobs
+restore
 
-display "=================================================="
-display "FINAL RESULTS SUMMARY"
-display "=================================================="
+* FIGURE A1: equal-state event study, original sample (AI-assisted).
+use `full_sample', clear
+final_es, weight(stack_weight) prefix(FigureA1_EqualState)
+* FIGURES A2 and A3: restricted population and equal-state event studies (AI-assisted).
+use "final_outputs/Restricted_sample.dta", clear
+final_es, weight(pop_stack_weight) prefix(FigureA2_RestrictedPopulation)
+final_es, weight(stack_weight) prefix(FigureA3_RestrictedEqualState)
 
-display "MODEL 1 coefficient: " %9.6f b1
-display "MODEL 1 effect (pp): " %9.3f (100*b1)
-display "MODEL 1 clustered SE: " %9.6f se1
-display "MODEL 1 clustered p: " %9.6f pcluster1
-display "MODEL 1 wild-bootstrap p: " %9.6f pwild1
-
-display "--------------------------------------------------"
-
-display "MODEL 2 coefficient: " %9.6f b2
-display "MODEL 2 effect (pp): " %9.3f (100*b2)
-display "MODEL 2 clustered SE: " %9.6f se2
-display "MODEL 2 clustered p: " %9.6f pcluster2
-display "MODEL 2 wild-bootstrap p: " %9.6f pwild2
-
-display "--------------------------------------------------"
-
-display "Pre-trend clustered joint p: " ///
-    %9.6f pretrend_cluster_p
-
-display "Pre-trend wild-bootstrap joint p: " ///
-    %9.6f pretrend_wild_p
-
-display "=================================================="
-
+display "FINAL RUN FINISHED. Review all outputs and log before using in manuscript."
 log close
+</script>
+<script type="text/plain" id="src-gold">
+"""
+Is Gold a Safe Haven for US Stocks? Evidence from GLD and SPY, 2005-2025
+Aella Nguyen, ECON340B Financial Econometrics
+
+Reproduces every number, table and figure in the final paper and the presentation.
+Paper tables: Table 1 = summary_stats.csv, Table 2 = regression_results.csv and
+model2_main.csv (full output in results.txt), Table 3 = robustness.csv.
+Paper figures: Figure 1 = fig_growth.png, Figure 2 = fig_scatter.png.
+
+How to run (Anaconda Prompt or VS Code terminal):
+    pip install pandas numpy statsmodels matplotlib
+    python gold_safe_haven.py --data data/daily_prices.csv
+
+Outputs go to the folder set by --out (default "outputs"):
+    summary_stats.csv, regression_results.csv, robustness.csv,
+    distribution_stats.csv, delayed_response.csv, model2_main.csv,
+    fig_scatter.png, fig_growth.png, and results.txt (plain-text log)
+"""
+
+import argparse
+from pathlib import Path
+
+import matplotlib
+matplotlib.use("Agg")  # save figures to files, no pop-up windows
+import matplotlib.dates
+import matplotlib.pyplot as plt
+import numpy as np
+import pandas as pd
+import statsmodels.formula.api as smf
+
+START, END = "2005-01-01", "2025-12-31"
+HAC_LAGS = 5
+
+# Palette used in the slides
+NAVY, ORANGE, RED, SLATE = "#0B3A66", "#E87722", "#B23A48", "#8A94A6"
+
+
+# ---------------------------------------------------------------- data
+def load_returns(path):
+    raw = pd.read_csv(path, usecols=["symbol", "trade_date", "close"])
+    raw["trade_date"] = pd.to_datetime(raw["trade_date"])
+
+    series = {}
+    for sym in ["GLD", "SPY"]:
+        px = (raw.loc[raw["symbol"] == sym, ["trade_date", "close"]]
+                 .sort_values("trade_date")
+                 .set_index("trade_date")["close"])
+        # Data checks from the proposal
+        assert px.index.is_unique, f"{sym}: duplicate dates"
+        assert px.notna().all(), f"{sym}: missing prices"
+        assert (px > 0).all(), f"{sym}: nonpositive prices"
+        # Simple return computed on each ETF's own calendar BEFORE matching,
+        # so the last 2004 price gives the first 2005 return
+        series[sym] = px.pct_change()
+
+    df = (pd.concat(series, axis=1, join="inner")
+            .dropna()
+            .loc[START:END]
+            .rename(columns={"GLD": "rG", "SPY": "rS"}))
+    return df
+
+
+def add_downturn(df, q, cutoff=None):
+    """D = 1 on the lowest q share of SPY days. Cutoff can be fixed from outside."""
+    out = df.copy()
+    c = out["rS"].quantile(q) if cutoff is None else cutoff
+    out["D"] = (out["rS"] <= c).astype(int)
+    return out, c
+
+
+# ---------------------------------------------------------------- models
+def fit(formula, data, lags=HAC_LAGS):
+    return smf.ols(formula, data=data).fit(cov_type="HAC",
+                                            cov_kwds={"maxlags": lags})
+
+
+def downturn_model(data, lags=HAC_LAGS):
+    m = fit("rG ~ rS + D + rS:D", data, lags)
+    t_sum = m.t_test("rS + rS:D = 0")          # beta + delta = 0
+    ci = np.asarray(t_sum.conf_int()).ravel()
+    return {
+        "n": int(m.nobs),
+        "n_down": int(data["D"].sum()),
+        "beta_normal": m.params["rS"],
+        "beta_normal_se": m.bse["rS"],
+        "delta": m.params["rS:D"],
+        "delta_se": m.bse["rS:D"],
+        "delta_p": m.pvalues["rS:D"],
+        "beta_down": float(np.asarray(t_sum.effect).ravel()[0]),
+        "beta_down_se": float(np.asarray(t_sum.sd).ravel()[0]),
+        "beta_down_lo": ci[0],
+        "beta_down_hi": ci[1],
+        "beta_down_p": float(t_sum.pvalue),
+        "gamma": m.params["D"],
+        "gamma_p": m.pvalues["D"],
+        "r2": m.rsquared,
+    }, m
+
+
+def mean_with_hac(x, lags=HAC_LAGS):
+    """Average return with a HAC confidence interval (regression on a constant)."""
+    m = smf.ols("y ~ 1", data=pd.DataFrame({"y": x})).fit(
+        cov_type="HAC", cov_kwds={"maxlags": lags})
+    lo, hi = m.conf_int().iloc[0]
+    return m.params.iloc[0], lo, hi, m.pvalues.iloc[0]
+
+
+def growth_figure(df, path, size=(8, 4.6)):
+    """Growth of $1 invested in GLD and SPY, with the 2007-09 crisis and the
+    2020 COVID crash shaded. Returns the drawdown in each window."""
+    g = (1 + df[["rG", "rS"]]).cumprod()
+    windows = [("2007-10-09", "2009-03-09", "2007-09\nfinancial crisis"),
+               ("2020-02-19", "2020-03-23", "COVID\ncrash")]
+    fig, ax = plt.subplots(figsize=size)
+    for a, b, lab in windows:
+        ax.axvspan(pd.Timestamp(a), pd.Timestamp(b), color="#E3E6EB", lw=0)
+        ax.text(pd.Timestamp(a), 10.3, lab, fontsize=8, color="#5C677D", va="top")
+    ax.plot(g.index, g.rS, color=NAVY, lw=1.6, label="SPY")
+    ax.plot(g.index, g.rG, color=ORANGE, lw=1.6, label="GLD")
+    end = g.index[-1]
+    ax.text(end + pd.Timedelta(days=60), g.rG.iloc[-1], f"GLD ${g.rG.iloc[-1]:.2f}",
+            color=ORANGE, fontsize=9, fontweight="bold", va="bottom")
+    ax.text(end + pd.Timedelta(days=60), g.rS.iloc[-1], f"SPY ${g.rS.iloc[-1]:.2f}",
+            color=NAVY, fontsize=9, fontweight="bold", va="top")
+    ax.set_xticks([pd.Timestamp(f"{y}-01-01") for y in range(2005, 2026, 5)])
+    ax.xaxis.set_major_formatter(lambda v, _: matplotlib.dates.num2date(v).strftime("%Y"))
+    ax.set_ylim(0, 10.5)
+    ax.set_xlim(g.index[0], end + pd.Timedelta(days=1100))
+    ax.set_ylabel("Value of $1")
+    ax.yaxis.set_major_formatter(lambda v, _: f"${v:.0f}")
+    ax.grid(axis="y", color="#E3E5E9", lw=0.8)
+    for sp in ["top", "right", "left"]:
+        ax.spines[sp].set_visible(False)
+    ax.spines["bottom"].set_color("#C9CDD4")
+    ax.tick_params(length=0)
+    fig.tight_layout()
+    fig.savefig(path, dpi=220, facecolor="white")
+    plt.close(fig)
+    out = {}
+    for a, b, lab in windows:
+        w = g.loc[a:b]
+        out[lab.replace("\n", " ")] = (w.iloc[-1] / w.iloc[0] - 1).to_dict()
+    return g.iloc[-1].to_dict(), out
+
+
+# ---------------------------------------------------------------- main
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--data", default="data/daily_prices.csv")
+    ap.add_argument("--out", default="outputs")
+    args = ap.parse_args()
+    out = Path(args.out)
+    out.mkdir(exist_ok=True)
+    log = []
+
+    def p(s=""):
+        print(s)
+        log.append(s)
+
+    df = load_returns(args.data)
+    p(f"Matched observations: {len(df)}  "
+      f"({df.index.min().date()} to {df.index.max().date()})")
+
+    # ---- Step 1: descriptive statistics
+    base, cut5 = add_downturn(df, 0.05)
+    rows = []
+    for label, sub in [("All days", base),
+                       ("Downturn days (worst 5%)", base[base.D == 1]),
+                       ("Other days", base[base.D == 0])]:
+        rows.append({
+            "sample": label, "n": len(sub),
+            "GLD mean %": sub.rG.mean() * 100, "GLD sd %": sub.rG.std() * 100,
+            "SPY mean %": sub.rS.mean() * 100, "SPY sd %": sub.rS.std() * 100,
+            "corr(GLD,SPY)": sub.rG.corr(sub.rS),
+            "share GLD up": (sub.rG > 0).mean(),
+        })
+    summ = pd.DataFrame(rows)
+    extra = pd.DataFrame({"GLD": [base.rG.min(), base.rG.max(), base.rG.skew(), base.rG.kurt()],
+                          "SPY": [base.rS.min(), base.rS.max(), base.rS.skew(), base.rS.kurt()]},
+                         index=["min", "max", "skewness", "excess kurtosis"])
+    extra.to_csv(out / "distribution_stats.csv")
+    summ.to_csv(out / "summary_stats.csv", index=False)
+    p(f"\n5% SPY cutoff: {cut5*100:.3f}%")
+    p(summ.round(4).to_string(index=False))
+
+    # ---- Step 2: average relationship (hedge test)
+    m1 = fit("rG ~ rS", base)
+    p("\nModel 1  rG = a + b rS  (HAC, 5 lags)")
+    p(f"  beta = {m1.params['rS']:.4f}  se = {m1.bse['rS']:.4f}  "
+      f"95% CI [{m1.conf_int().loc['rS',0]:.4f}, {m1.conf_int().loc['rS',1]:.4f}]  "
+      f"p = {m1.pvalues['rS']:.4f}   R2 = {m1.rsquared:.4f}")
+    p(f"  constant = {m1.params['Intercept']:.5f}  se = {m1.bse['Intercept']:.5f}")
+
+    # ---- Step 3: main model (safe-haven test)
+    main_res, m2 = downturn_model(base)
+    p("\nModel 2  rG = a + b rS + g D + d (rS x D)  (HAC, 5 lags)")
+    p(m2.summary().tables[1].as_text())
+    p(f"  Slope on other days (beta)     = {main_res['beta_normal']:.4f}")
+    p(f"  Slope on downturn days (b + d) = {main_res['beta_down']:.4f}  "
+      f"95% CI [{main_res['beta_down_lo']:.4f}, {main_res['beta_down_hi']:.4f}]  "
+      f"p = {main_res['beta_down_p']:.4f}")
+    p(f"  Change in slope (delta)        = {main_res['delta']:.4f}  "
+      f"p = {main_res['delta_p']:.4f}")
+
+    mu, lo, hi, pv = mean_with_hac(base.loc[base.D == 1, "rG"])
+    p(f"  Avg GLD return on downturn days = {mu*100:.3f}%  "
+      f"95% CI [{lo*100:.3f}%, {hi*100:.3f}%]  p = {pv:.4f}")
+    mu_spy = base.loc[base.D == 1, "rS"].mean()
+    p(f"  Avg SPY return on downturn days = {mu_spy*100:.3f}%")
+
+    reg = pd.DataFrame([{"model": "Model 1 (all days)",
+                         "const": m1.params["Intercept"], "const_se": m1.bse["Intercept"],
+                         "beta": m1.params["rS"], "se": m1.bse["rS"],
+                         "p": m1.pvalues["rS"], "r2": m1.rsquared,
+                         "n": int(m1.nobs)}])
+    reg.to_csv(out / "regression_results.csv", index=False)
+    pd.DataFrame([main_res]).to_csv(out / "model2_main.csv", index=False)
+
+    # ---- Step 4: robustness
+    rob = [{"spec": "Main: 5% cutoff, HAC 5", **main_res}]
+
+    one, cut1 = add_downturn(df, 0.01)
+    r, _ = downturn_model(one)
+    rob.append({"spec": "1% cutoff (severe days)", **r})
+    p(f"\n1% SPY cutoff: {cut1*100:.3f}%")
+
+    no2020 = base[base.index.year != 2020]          # keep the full-sample 5% cutoff
+    r, _ = downturn_model(no2020)
+    rob.append({"spec": "Exclude 2020, same cutoff", **r})
+
+    r, _ = downturn_model(base, lags=10)
+    rob.append({"spec": "HAC with 10 lags", **r})
+
+    # Subperiods: same full-sample 5% cutoff, so a "downturn day" means the same thing
+    for a, b in [("2005", "2012"), ("2013", "2019"), ("2020", "2025")]:
+        r, _ = downturn_model(base.loc[a:b])
+        rob.append({"spec": f"Subperiod {a}-{b}, same cutoff", **r})
+
+    rob = pd.DataFrame(rob)
+    rob.to_csv(out / "robustness.csv", index=False)
+    cols = ["spec", "n", "n_down", "beta_normal", "beta_down",
+            "beta_down_lo", "beta_down_hi", "beta_down_p", "delta", "delta_p"]
+    p("\nRobustness")
+    p(rob[cols].round(4).to_string(index=False))
+
+    # ---- Step 5: does gold respond with a delay?
+    # Cumulative GLD return from day t to day t+h, regressed on the downturn dummy
+    p("\nDelayed response: cumulative GLD return from t to t+h (HAC lags = max(5, h+1))")
+    lag_rows = []
+    lg = np.log1p(base["rG"])
+    for h in [0, 1, 5, 10, 20]:
+        cum = sum(lg.shift(-k) for k in range(h + 1))
+        d = pd.DataFrame({"y": np.expm1(cum), "D": base["D"]}).dropna()
+        m = fit("y ~ D", d, lags=max(HAC_LAGS, h + 1))
+        row = {"h": h, "GLD after downturn %": d.loc[d.D == 1, "y"].mean() * 100,
+               "GLD after other days %": d.loc[d.D == 0, "y"].mean() * 100,
+               "difference %": m.params["D"] * 100, "p": m.pvalues["D"]}
+        lag_rows.append(row)
+    lag = pd.DataFrame(lag_rows)
+    lag.to_csv(out / "delayed_response.csv", index=False)
+    p(lag.round(3).to_string(index=False))
+
+    # ---- Figures
+    plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 9})
+    fig, ax = plt.subplots(figsize=(4.6, 3.3))
+    o, d = base[base.D == 0], base[base.D == 1]
+    ax.scatter(o.rS * 100, o.rG * 100, s=5, color=SLATE, alpha=0.45,
+               label="Other days", linewidths=0)
+    ax.scatter(d.rS * 100, d.rG * 100, s=9, color=RED, alpha=0.85,
+               label="Worst 5% of SPY days", linewidths=0)
+    for sub, b, a, col in [(o, main_res["beta_normal"], m2.params["Intercept"], NAVY),
+                           (d, main_res["beta_down"],
+                            m2.params["Intercept"] + main_res["gamma"], RED)]:
+        xs = np.linspace(sub.rS.min(), sub.rS.max(), 50)
+        ax.plot(xs * 100, (a + b * xs) * 100, color=col, lw=2)
+    ax.axhline(0, color="#CCCCCC", lw=0.8, zorder=0)
+    ax.axvline(0, color="#CCCCCC", lw=0.8, zorder=0)
+    ax.set_xlabel("SPY daily return (%)")
+    ax.set_ylabel("GLD daily return (%)")
+    ax.legend(frameon=False, loc="upper left")
+    for s in ["top", "right"]:
+        ax.spines[s].set_visible(False)
+    fig.tight_layout()
+    fig.savefig(out / "fig_scatter.png", dpi=200)
+
+    plt.close(fig)
+    final, dd = growth_figure(df, out / "fig_growth.png", size=(4.6, 3.3))
+    p(f"\nGrowth of $1 by end of sample: GLD ${final['rG']:.2f}, SPY ${final['rS']:.2f}")
+    for k, v in dd.items():
+        p(f"  {k}: GLD {v['rG']*100:.1f}%, SPY {v['rS']*100:.1f}%")
+
+    p(f"\nSaved outputs to {out.resolve()}")
+    (out / "results.txt").write_text("\n".join(log), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()
 </script>
 <script type="text/plain" id="src-alphabet-sql">
 -- 04_tieout_checks.sql
@@ -4207,7 +4830,7 @@ $$("[data-toggle-table]").forEach(function (btn) {
 });
 
 /* ---------- event-study coefficient plot ---------- */
-CH["mw-es"] = {"type": "coef", "domain": [-5, 5], "ticks": [-4, -2, 0, 2, 4], "pts": [[-12, -1.531, -4.321, 1.2591], [-11, -1.1232, -4.3584, 2.1121], [-10, -0.6017, -3.4642, 2.2608], [-9, -0.9589, -3.6927, 1.7748], [-8, 0.56, -1.9546, 3.0746], [-7, 0.2479, -2.5405, 3.0363], [-6, -0.0754, -3.6164, 3.4656], [-5, 1.3861, -1.4213, 4.1934], [-4, -1.3722, -3.6845, 0.9401], [-3, -0.1825, -2.4788, 2.1137], [-2, -0.4134, -2.3711, 1.5444], [-1, 0.0, 0.0, 0.0], [0, 0.8911, -1.2089, 2.9912], [1, -0.8709, -2.4675, 0.7257], [2, -1.6408, -3.9135, 0.6319], [3, -1.3583, -3.2279, 0.5113], [4, 0.7484, -1.6141, 3.111], [5, 0.5937, -2.3924, 3.5798], [6, -0.4036, -3.3857, 2.5784], [7, 1.7224, -0.9926, 4.4375], [8, -0.5956, -3.1138, 1.9225], [9, -1.2907, -4.0329, 1.4516], [10, 1.2564, -1.6634, 4.1763], [11, -1.8138, -4.1018, 0.4742]], "table": {"head": ["Event month", "Estimate (pp)", "95% CI low", "95% CI high"], "rows": [["−12", "−1.53", "−4.32", "+1.26"], ["−11", "−1.12", "−4.36", "+2.11"], ["−10", "−0.60", "−3.46", "+2.26"], ["−9", "−0.96", "−3.69", "+1.77"], ["−8", "+0.56", "−1.95", "+3.07"], ["−7", "+0.25", "−2.54", "+3.04"], ["−6", "−0.08", "−3.62", "+3.47"], ["−5", "+1.39", "−1.42", "+4.19"], ["−4", "−1.37", "−3.68", "+0.94"], ["−3", "−0.18", "−2.48", "+2.11"], ["−2", "−0.41", "−2.37", "+1.54"], ["−1 (reference)", "0.00", "", ""], ["0", "+0.89", "−1.21", "+2.99"], ["+1", "−0.87", "−2.47", "+0.73"], ["+2", "−1.64", "−3.91", "+0.63"], ["+3", "−1.36", "−3.23", "+0.51"], ["+4", "+0.75", "−1.61", "+3.11"], ["+5", "+0.59", "−2.39", "+3.58"], ["+6", "−0.40", "−3.39", "+2.58"], ["+7", "+1.72", "−0.99", "+4.44"], ["+8", "−0.60", "−3.11", "+1.92"], ["+9", "−1.29", "−4.03", "+1.45"], ["+10", "+1.26", "−1.66", "+4.18"], ["+11", "−1.81", "−4.10", "+0.47"]]}};
+CH["mw-es"] = {"type": "coef", "domain": [-6, 6], "ticks": [-4, -2, 0, 2, 4], "pts": [[-12, -1.9418, -4.5849, 0.7013], [-11, -1.5153, -4.3687, 1.3381], [-10, -0.7524, -4.124, 2.6191], [-9, -1.0858, -4.0061, 1.8346], [-8, 0.2515, -2.611, 3.1141], [-7, -0.1665, -2.9982, 2.6652], [-6, -0.5194, -4.7129, 3.674], [-5, 0.6292, -2.3626, 3.6209], [-4, -0.4352, -3.0997, 2.2293], [-3, 0.2957, -1.9189, 2.5104], [-2, 0.2932, -1.5761, 2.1625], [-1, 0.0, 0.0, 0.0], [0, -0.1888, -1.8139, 1.4362], [1, 0.0176, -2.0603, 2.0954], [2, -0.7051, -3.2763, 1.8662], [3, -0.8823, -3.1236, 1.3589], [4, 0.008, -2.2357, 2.2518], [5, 1.5332, -1.6754, 4.7417], [6, 0.3711, -2.6671, 3.4093], [7, 1.8583, -1.5166, 5.2331], [8, 0.8934, -2.4155, 4.2024], [9, 0.0753, -2.6531, 2.8037], [10, 2.1852, -0.3542, 4.7247], [11, -0.3403, -2.904, 2.2234]], "table": {"head": ["Event month", "Estimate (pp)", "95% CI low", "95% CI high"], "rows": [["−12", "−1.94", "−4.58", "+0.70"], ["−11", "−1.52", "−4.37", "+1.34"], ["−10", "−0.75", "−4.12", "+2.62"], ["−9", "−1.09", "−4.01", "+1.83"], ["−8", "+0.25", "−2.61", "+3.11"], ["−7", "−0.17", "−3.00", "+2.67"], ["−6", "−0.52", "−4.71", "+3.67"], ["−5", "+0.63", "−2.36", "+3.62"], ["−4", "−0.44", "−3.10", "+2.23"], ["−3", "+0.30", "−1.92", "+2.51"], ["−2", "+0.29", "−1.58", "+2.16"], ["−1 (reference)", "0.00", "", ""], ["0", "−0.19", "−1.81", "+1.44"], ["+1", "+0.02", "−2.06", "+2.10"], ["+2", "−0.71", "−3.28", "+1.87"], ["+3", "−0.88", "−3.12", "+1.36"], ["+4", "+0.01", "−2.24", "+2.25"], ["+5", "+1.53", "−1.68", "+4.74"], ["+6", "+0.37", "−2.67", "+3.41"], ["+7", "+1.86", "−1.52", "+5.23"], ["+8", "+0.89", "−2.42", "+4.20"], ["+9", "+0.08", "−2.65", "+2.80"], ["+10", "+2.19", "−0.35", "+4.72"], ["+11", "−0.34", "−2.90", "+2.22"]]}};
 RENDER.coef = function (el, s, W, first) {
   var narrow = W < 560, H = narrow ? 280 : 310, m = { t: 30, r: 8, b: 46, l: 40 };
   var iw = W - m.l - m.r, ih = H - m.t - m.b, n = s.pts.length, band = iw / n;
@@ -4233,6 +4856,59 @@ RENDER.coef = function (el, s, W, first) {
   });
   T(svg, m.l + iw / 2, H - 6, "Months relative to the increase", "xlabel", "middle");
 };
+
+/* ---------- Gold: growth of $1, crash-day bars, slope intervals ---------- */
+RENDER.growth = function (el, s, W, first) {
+  var narrow = W < 560, H = narrow ? 270 : 310, m = { t: 40, r: narrow ? 60 : 92, b: 32, l: 40 };
+  var n = s.series[0].values.length, iw = W - m.l - m.r, ih = H - m.t - m.b;
+  var x = function (i) { return m.l + i * iw / (n - 1); };
+  var y = function (v) { return m.t + (s.domain[1] - v) / (s.domain[1] - s.domain[0]) * ih; };
+  var svg = svgRoot(el, W, H, first); el.replaceChildren(svg);
+  s.ticks.forEach(function (t) { var yy = Math.round(y(t)) + 0.5; S("line", { x1: m.l, x2: W - m.r, y1: yy, y2: yy, "class": t === 0 ? "axis" : "grid" }, svg); T(svg, m.l - 8, yy + 4, "$" + t, "tick", "end"); });
+  s.shade.forEach(function (b) {
+    var x0 = x(b.from), x1 = x(b.to);
+    S("rect", { x: x0, y: m.t - 6, width: Math.max(3, x1 - x0), height: ih + 6, "class": "shade" }, svg);
+    T(svg, x0, m.t - 12, narrow ? b.short : b.label, "xlabel-sm halo", "start");
+  });
+  s.years.forEach(function (yr) { var xx = x((yr - s.y0) * 12); if (!narrow || yr % 10 === 5) T(svg, xx, H - 10, String(yr), "tick", "middle"); });
+  var lines = [];
+  s.series.forEach(function (sr) {
+    lines.push(S("path", { d: sr.values.map(function (v, i) { return (i ? "L" : "M") + x(i).toFixed(1) + " " + y(v).toFixed(1); }).join(""), "class": "line " + sr.line }, svg));
+    var lv = sr.values[n - 1];
+    T(svg, x(n - 1) + 8, y(lv) + sr.dy, "$" + lv.toFixed(2) + (narrow ? "" : " " + sr.short), "vlabel", "start");
+  });
+  var bw = iw / (n - 1) * 12;
+  for (var yr = s.y0; yr <= s.y1; yr++) {
+    var ie = (yr - s.y0) * 12 + 12, marks = [];
+    s.series.forEach(function (sr) { marks.push(S("circle", { cx: x(ie), cy: y(sr.values[ie]), r: 4.5, "class": "dot gdot " + sr.cls }, svg)); });
+    hit(svg, x(ie) - bw, m.t, bw, ih, s.series.map(function (sr) { return sr.short + " $" + sr.values[ie].toFixed(2); }).join(" · "), "End of " + yr, lines.concat(marks));
+  }
+};
+RENDER.forest = function (el, s, W, first) {
+  var narrow = W < 560, labelW = narrow ? 0 : 200, rowH = narrow ? 52 : 38;
+  var m = { t: 18, r: 16, b: 34, l: narrow ? 12 : labelW };
+  var H = m.t + s.rows.length * rowH + m.b;
+  var x = function (v) { return m.l + (v - s.domain[0]) / (s.domain[1] - s.domain[0]) * (W - m.l - m.r); };
+  var svg = svgRoot(el, W, H, first); el.replaceChildren(svg);
+  s.ticks.forEach(function (t) { var xx = Math.round(x(t)) + 0.5; S("line", { x1: xx, x2: xx, y1: m.t - 6, y2: H - m.b, "class": t === 0 ? "axis" : "grid" }, svg); T(svg, xx, H - 12, (t > 0 ? "+" : t < 0 ? MINUS : "") + Math.abs(t).toFixed(1), "tick", "middle"); });
+  var x0 = Math.round(x(0)) + 0.5;
+  S("line", { x1: x0, x2: x0, y1: m.t - 6, y2: H - m.b, "class": "mk-target", "stroke-dasharray": "4 4" }, svg);
+  s.rows.forEach(function (r, i) {
+    var top = m.t + i * rowH, cy = narrow ? top + 36 : top + rowH / 2, marks = [];
+    if (narrow) { var lt = T(svg, m.l, top + 16, r.label, "xlabel-strong halo", "start"); var st = S("tspan", { "class": "xlabel-sm", dx: 6 }, lt); st.textContent = r.sub; }
+    else { T(svg, m.l - 14, cy - 1, r.label, "xlabel-strong", "end"); T(svg, m.l - 14, cy + 13, r.sub, "xlabel-sm", "end"); }
+    marks.push(S("line", { x1: x(r.lo), x2: x(r.hi), y1: cy, y2: cy, "class": "whisker" + (r.sig ? " wsig" : "") }, svg));
+    marks.push(S("circle", { cx: x(r.b), cy: cy, r: 5, "class": "dot " + (r.sig ? "s2" : "s1") }, svg));
+    hit(svg, m.l, top, W - m.l - m.r, rowH, sgn(r.b, 3) + " (p = " + r.p + ")", r.label + " · 95% CI " + sgn(r.lo, 2) + " to " + sgn(r.hi, 2), marks);
+  });
+};
+CH["gold-growth"] = {"type": "growth", "domain": [0, 10.5], "ticks": [0, 2, 4, 6, 8, 10], "y0": 2005, "y1": 2025, "years": [2005, 2010, 2015, 2020, 2025], "shade": [{"from": 34, "to": 51, "label": "2007-09 crisis", "short": "2007-09"}, {"from": 182, "to": 183, "label": "COVID crash", "short": "COVID"}], "series": [{"name": "Gold (GLD)", "short": "GLD", "cls": "s2", "line": "ln2", "dy": -4, "values": [1.0, 0.964, 0.994, 0.978, 0.99, 0.951, 0.992, 0.978, 0.991, 1.066, 1.059, 1.121, 1.178, 1.295, 1.28, 1.326, 1.486, 1.466, 1.398, 1.442, 1.422, 1.358, 1.375, 1.47, 1.443, 1.48, 1.518, 1.501, 1.532, 1.496, 1.467, 1.502, 1.519, 1.678, 1.795, 1.765, 1.883, 2.087, 2.196, 2.064, 1.978, 1.997, 2.087, 2.057, 1.866, 1.942, 1.629, 1.834, 1.975, 2.085, 2.115, 2.061, 1.992, 2.196, 2.082, 2.131, 2.132, 2.257, 2.341, 2.64, 2.45, 2.419, 2.498, 2.487, 2.634, 2.714, 2.778, 2.637, 2.787, 2.92, 3.028, 3.092, 3.167, 2.965, 3.143, 3.193, 3.479, 3.416, 3.333, 3.614, 4.058, 3.609, 3.821, 3.884, 3.47, 3.866, 3.751, 3.701, 3.696, 3.462, 3.543, 3.573, 3.749, 3.924, 3.809, 3.791, 3.699, 3.68, 3.493, 3.526, 3.26, 3.058, 2.719, 2.921, 3.074, 2.926, 2.916, 2.756, 2.651, 2.742, 2.914, 2.822, 2.836, 2.75, 2.923, 2.817, 2.828, 2.653, 2.572, 2.56, 2.593, 2.818, 2.652, 2.595, 2.591, 2.605, 2.566, 2.396, 2.484, 2.44, 2.495, 2.327, 2.316, 2.442, 2.709, 2.686, 2.823, 2.65, 2.887, 2.945, 2.849, 2.868, 2.784, 2.551, 2.503, 2.638, 2.722, 2.711, 2.757, 2.754, 2.695, 2.757, 2.873, 2.776, 2.755, 2.765, 2.823, 2.914, 2.854, 2.872, 2.845, 2.811, 2.709, 2.648, 2.592, 2.574, 2.629, 2.638, 2.768, 2.848, 2.831, 2.786, 2.767, 2.816, 3.041, 3.041, 3.282, 3.171, 3.252, 3.147, 3.263, 3.409, 3.388, 3.38, 3.626, 3.719, 3.821, 4.234, 4.22, 4.044, 4.023, 3.805, 4.072, 3.941, 3.694, 3.652, 3.782, 4.073, 3.782, 3.877, 3.874, 3.749, 3.805, 3.779, 3.903, 3.838, 4.073, 4.124, 4.039, 3.907, 3.846, 3.747, 3.636, 3.531, 3.468, 3.763, 3.873, 4.096, 3.876, 4.183, 4.219, 4.163, 4.07, 4.163, 4.11, 3.914, 4.203, 4.309, 4.365, 4.303, 4.322, 4.697, 4.837, 4.916, 4.909, 5.172, 5.281, 5.549, 5.788, 5.607, 5.528, 5.903, 6.011, 6.579, 6.935, 6.932, 6.96, 6.917, 7.262, 8.116, 8.405, 8.856, 9.048]}, {"name": "Stocks (SPY)", "short": "SPY", "cls": "s1", "line": "ln1", "dy": 12, "values": [1.0, 0.978, 0.998, 0.98, 0.961, 0.992, 0.994, 1.032, 1.022, 1.03, 1.006, 1.05, 1.048, 1.073, 1.08, 1.097, 1.111, 1.078, 1.081, 1.085, 1.109, 1.139, 1.175, 1.198, 1.214, 1.233, 1.208, 1.222, 1.277, 1.32, 1.301, 1.26, 1.276, 1.325, 1.343, 1.291, 1.277, 1.2, 1.169, 1.158, 1.213, 1.232, 1.129, 1.119, 1.136, 1.029, 0.859, 0.799, 0.807, 0.741, 0.661, 0.716, 0.787, 0.833, 0.833, 0.895, 0.928, 0.961, 0.943, 1.001, 1.02, 0.983, 1.013, 1.075, 1.092, 1.005, 0.953, 1.018, 0.972, 1.059, 1.1, 1.1, 1.173, 1.201, 1.242, 1.242, 1.278, 1.264, 1.243, 1.218, 1.151, 1.071, 1.188, 1.183, 1.195, 1.251, 1.305, 1.347, 1.338, 1.258, 1.309, 1.324, 1.358, 1.392, 1.367, 1.374, 1.387, 1.458, 1.476, 1.532, 1.562, 1.599, 1.577, 1.659, 1.609, 1.66, 1.737, 1.788, 1.835, 1.77, 1.851, 1.866, 1.879, 1.922, 1.962, 1.936, 2.012, 1.984, 2.031, 2.087, 2.082, 2.02, 2.134, 2.1, 2.121, 2.148, 2.104, 2.152, 2.021, 1.969, 2.137, 2.144, 2.107, 2.002, 2.001, 2.135, 2.144, 2.18, 2.188, 2.268, 2.27, 2.27, 2.231, 2.313, 2.36, 2.402, 2.497, 2.5, 2.525, 2.56, 2.577, 2.63, 2.637, 2.69, 2.754, 2.838, 2.872, 3.034, 2.924, 2.844, 2.859, 2.928, 2.945, 3.054, 3.152, 3.17, 2.951, 3.006, 2.741, 2.961, 3.057, 3.112, 3.239, 3.033, 3.244, 3.293, 3.238, 3.301, 3.373, 3.496, 3.597, 3.596, 3.311, 2.898, 3.266, 3.421, 3.482, 3.687, 3.944, 3.796, 3.702, 4.105, 4.257, 4.213, 4.33, 4.527, 4.766, 4.798, 4.905, 5.025, 5.175, 4.933, 5.28, 5.237, 5.479, 5.19, 5.037, 5.227, 4.768, 4.779, 4.385, 4.788, 4.593, 4.168, 4.507, 4.758, 4.484, 4.765, 4.646, 4.818, 4.895, 4.917, 5.236, 5.408, 5.32, 5.067, 4.957, 5.41, 5.657, 5.747, 6.047, 6.245, 5.993, 6.296, 6.518, 6.597, 6.751, 6.893, 6.832, 7.239, 7.065, 7.255, 7.163, 6.764, 6.705, 7.126, 7.492, 7.665, 7.822, 8.101, 8.294, 8.31, 8.317]}], "table": {"head": ["Year end", "Gold (GLD)", "Stocks (SPY)"], "rows": [["2005", "$1.18", "$1.05"], ["2006", "$1.44", "$1.21"], ["2007", "$1.88", "$1.28"], ["2008", "$1.98", "$0.81"], ["2009", "$2.45", "$1.02"], ["2010", "$3.17", "$1.17"], ["2011", "$3.47", "$1.20"], ["2012", "$3.70", "$1.39"], ["2013", "$2.65", "$1.83"], ["2014", "$2.59", "$2.08"], ["2015", "$2.32", "$2.11"], ["2016", "$2.50", "$2.36"], ["2017", "$2.82", "$2.87"], ["2018", "$2.77", "$2.74"], ["2019", "$3.26", "$3.60"], ["2020", "$4.07", "$4.26"], ["2021", "$3.90", "$5.48"], ["2022", "$3.87", "$4.48"], ["2023", "$4.37", "$5.66"], ["2024", "$5.53", "$7.07"], ["2025", "$9.05", "$8.32"]]}};
+CH["gold-days"] = { type: "grouped", height: 270, yMin: -3.4, yMax: 0.8, ticks: [-3, -2, -1, 0], gap: 8, barMax: 56,
+  categories: ["Other days (5,018)", "Worst 5% of SPY days (265)"], catShort: ["Other days", "Worst 5%"],
+  tickFmt: function (v) { return (v < 0 ? MINUS : "") + Math.abs(v) + "%"; }, fmt: function (v) { return sgn(v, 2) + "%"; }, fmtShort: function (v) { return sgn(v, 2); },
+  series: [{ name: "Stocks (SPY)", cls: "s1", values: [0.2042, -2.9232] }, { name: "Gold (GLD)", cls: "s2", values: [0.0544, -0.0753] }],
+  table: { head: ["Days", "SPY average", "GLD average", "GLD up"], rows: [["Other days (5,018)", "+0.20%", "+0.05%", "53.7%"], ["Worst 5% of SPY days (265)", MINUS + "2.92%", MINUS + "0.08%", "43.8%"]] } };
+CH["gold-forest"] = {"type": "forest", "domain": [-0.9, 0.9], "ticks": [-0.8, -0.4, 0, 0.4, 0.8], "rows": [{"label": "Main estimate", "sub": "worst 5%, 265 days", "b": -0.029, "lo": -0.2747, "hi": 0.2166, "p": "0.82", "sig": false}, {"label": "Worst 1% only", "sub": "53 days", "b": 0.2273, "lo": -0.2042, "hi": 0.6588, "p": "0.30", "sig": false}, {"label": "Without 2020", "sub": "237 days", "b": -0.1513, "lo": -0.457, "hi": 0.1543, "p": "0.33", "sig": false}, {"label": "10 HAC lags", "sub": "265 days", "b": -0.029, "lo": -0.2797, "hi": 0.2216, "p": "0.82", "sig": false}, {"label": "2005-2012", "sub": "133 days", "b": -0.2477, "lo": -0.609, "hi": 0.1135, "p": "0.18", "sig": false}, {"label": "2013-2019", "sub": "50 days", "b": -0.1388, "lo": -0.8001, "hi": 0.5224, "p": "0.68", "sig": false}, {"label": "2020-2025", "sub": "82 days", "b": 0.2133, "lo": 0.0782, "hi": 0.3485, "p": "0.002", "sig": true}], "table": {"head": ["Specification", "Slope (β + δ)", "95% CI", "p-value"], "rows": [["Main estimate (worst 5%, 265 days)", "−0.029", "−0.27 to +0.22", "0.82"], ["Worst 1% only (53 days)", "+0.227", "−0.20 to +0.66", "0.30"], ["Without 2020 (237 days)", "−0.151", "−0.46 to +0.15", "0.33"], ["10 HAC lags (265 days)", "−0.029", "−0.28 to +0.22", "0.82"], ["2005-2012 (133 days)", "−0.248", "−0.61 to +0.11", "0.18"], ["2013-2019 (50 days)", "−0.139", "−0.80 to +0.52", "0.68"], ["2020-2025 (82 days)", "+0.213", "+0.08 to +0.35", "0.002"]]}};
 
 /* ---------- Tesla Energy: margin lines and gross profit bridge ---------- */
 var TQ = ["Q1|2025", "Q2|2025", "Q3|2025", "Q4|2025", "Q1|2026", "Q2|2026", "Q3|2026"];
@@ -4349,7 +5025,7 @@ CH["watch-peers"] = { type: "lines", domain: [0, 250], ticks: [0, 50, 100, 150, 
     { name: "Alphabet", short: "Alphabet", cls: "s2", line: "ln2 lnb", values: [52.53, 57.72, 66.98, 77.87, 91.45, 109.92, 132.4, 159.8] }] };
 
 /* ---------- router ---------- */
-var PROJECTS = ["microsoft", "alphabet", "tesla-energy", "indego", "cfa", "citi", "minwage", "factor", "fidelity", "tsla"];
+var PROJECTS = ["microsoft", "alphabet", "tesla-energy", "indego", "cfa", "citi", "minwage", "gold", "factor", "fidelity", "tsla"];
 var PAGES = PROJECTS.concat(["capex-watch"]);
 var home = $("#view-home"), views = $$("article.view"), current = null;
 function instantScroll(fn) { var h = document.documentElement, b = h.style.scrollBehavior; h.style.scrollBehavior = "auto"; fn(); h.style.scrollBehavior = b; }
@@ -4453,7 +5129,8 @@ function claudeDownload(link) {
 var DOCS = {
   indego: { title: "Indego growth brief", pages: 2, w: 1600, h: 900, pdf: "doc-indego-brief.pdf", file: "Aella_Nguyen_Indego_Growth_Brief.pdf" },
   cfa: { title: "Carpenter Technology equity research", pages: 38, w: 1400, h: 788, pdf: "doc-cfa-carpenter-technology.pdf", file: "Aella_Nguyen_CFA_Carpenter_Technology.pdf" },
-  minwage: { title: "Minimum wage and teen employment, final paper", pages: 9, w: 1100, h: 1424, portrait: true, pdf: "doc-minimum-wage-paper.pdf", file: "Aella_Nguyen_Minimum_Wage_Teen_Employment.pdf" },
+  minwage: { title: "Minimum wage and teen employment, final paper", pages: 24, w: 1100, h: 1424, portrait: true, pdf: "doc-minimum-wage-paper.pdf", file: "Aella_Nguyen_Minimum_Wage_Teen_Employment.pdf" },
+  gold: { title: "Gold as a safe haven for US stocks, final paper", pages: 5, w: 1100, h: 1424, portrait: true, pdf: "doc-gold-safe-haven-paper.pdf", file: "Aella_Nguyen_Gold_Safe_Haven.pdf" },
   alphabet: { title: "Alphabet 2027 depreciation and margin plan", pages: 9, w: 1400, h: 788, pdf: "doc-alphabet-2027-depreciation.pdf", file: "Aella_Nguyen_Alphabet_2027_Depreciation_Deck.pdf" },
   "alphabet-memo": { title: "CFO memo: Alphabet 2027 depreciation and margin plan", pages: 2, w: 1100, h: 1424, portrait: true, pdf: "doc-alphabet-cfo-memo.pdf", file: "Aella_Nguyen_Alphabet_CFO_Memo.pdf" },
   tesla: { title: "Tesla Energy: margin quality and the 2027 pricing decision", pages: 10, w: 1400, h: 788, pdf: "doc-tesla-energy-2027.pdf", file: "Aella_Nguyen_Tesla_Energy_2027.pdf" },
